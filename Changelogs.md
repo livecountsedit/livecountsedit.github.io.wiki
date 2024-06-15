@@ -1,0 +1,100 @@
+## Before Trying New Updates
+If changes don't seem to have taken effect or the website seems broken, try the steps outlined [here](https://github.com/livecountsedit/livecountsedit.github.io/wiki/New-Updates-Not-Working%3F).
+
+To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://discord.gg/Uke3tdtYnD). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
+
+Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
+
+## 6.10.5 - June 15, 2024
+
+Link: <https://lcedit.com/studio/>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/bb2d18e25c3ad705316e733a0ab29624f45642ac>
+
+### Changes
+- Fixed the YouTube Studio animation and added the new odometer library
+    - Leading zeros no longer show during the animation if the number of digits change (as in the [MrBeast 100 million livestream](https://www.youtube.com/watch?v=er5LLR2oCmg&t=1183s)).
+    - Cleaned up the code by using the new odometer
+        - This also means negative numbers and numbers with more than 12 digits work now. Just know that if you go above 16 digits, the last few digits may not work correctly, and going above 21 digits can cause things to break (this is due to how floating point numbers work)
+    - The new odometer library will soon be added to other counters and allow you to customize the odometer animation.
+
+### Fixes
+- Huge thanks to Weiyu for helping fix a few things on other counters!
+    - Avatar on right side of compare mode on Akshatmittal was not working
+    - YouTube icon was missing on SocialBlade
+
+## 6.10.4 - May 12, 2024
+Link: <https://lcedit.com/top50/>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/f6632634a9b4ef362f7e0497e31d0ee7ce54f633>
+
+### Changes
+- Made the styles of top 50 more "enjoyable" (dark theme)
+- Added more options for customizing the FYSC (youtube integration)
+    - Adding ?returnText= or &returnText= will allow you to customize NightBot's response to a given command
+    - There is now a way to view a channel's subscribers directly from the live chat using NightBot
+- Started work on an animated cards option
+    - This is not easy as I've learned the hard way many times...
+
+## 6.10.3 - April 25, 2024
+Link: <https://lcedit.com/akshatmittal/>
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/b545f0fed5a4a799328fbc2f0bae623403255bf7>
+
+### Fixes
+- Unblurred banner on Akshatmittal
+
+## 6.10.2 - April 7, 2024
+Link: <https://lcedit.com/top50/>
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/213139173bdda86dd08f42ab3df853bf0f13e027>
+
+### Changes
+- Refresh button
+    -Refreshes the data of the current selected channel in the "Edit" boxes
+- Note saying that counters will pause while selecting channels for popup in the alert message
+- Quick select and refresh tutorial
+- Quick select is now a button instead of being text
+
+### Fixes
+- Negative signs and commas still not changing color when counter moves down
+- Decimal counts issue when editing a count to a decimal gain
+- Decimals in abbreviated mode
+- Selections not working correctly
+- Quick select not updating the value of the select menu
+- Select menu would become blank after deleting a channel instead of saying "Select"
+- Data for the channel would remain in the edit boxes even after being deselected or deleted
+- Image border color not updating, "Zero all counters" not updating if counters are paused
+- Counters would gain when being zeroed
+
+## 6.10.1 - April 7, 2024
+Link: <https://lcedit.com/top50/>
+
+Github commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/8a5f07a061f481d4c5bf7515ab2d1e59ff5f26e0>
+
+### Fixes
+- Top 50 cards with differences would be to tall to fit on screen when aspect ratio is greater than 1.6
+- Top 50 cards now stay the same size regardless of whether differences are enabled, the rest of the contents just shrink
+- Hotkey to hide settings would trigger when typing in textboxes
+- On narrow screens, the counter would overlap with the channel name
+- Comma and negative sign not changing color when odometer update colors are set
+- Difference counters weren't in the same font as the regular counters
+
+## 6.10.0 - Aoril 6, 2024
+Top 50 Update
+
+Link: <https://lcedit.com/top50/>
+
+Github commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/1943a4ebaa01e0f60e25d010d2af1638f0a6acfd>
+
+### Changes
+- Added differences (sub gaps) to Top 50.
+    - Check the "Show Differences" option to enable.
+- Added a "Zero all counters" button to Top 50.
+    - This button will set all counters to zero after a confirmation.
+- Added a "Show Blank Slots" option to Top 50.
+    - If unchecked, only the box for the slot will appear in blank slots.
+    - Blank slots are now shown with as a blank channel with a blank profile picture instead of the default profile picture and "Loading".
+
+### Fixes
+- HTML injection issues
+- Fastest icon not showing up when slowest icon is enabled and the gains for all channels are tied
+- Overflow pushing the counter below the image so it is no longer visible
