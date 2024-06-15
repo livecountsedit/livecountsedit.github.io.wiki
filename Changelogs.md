@@ -38,6 +38,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/f6632
 
 ## 6.10.3 - April 25, 2024
 Link: <https://lcedit.com/akshatmittal/>
+
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/b545f0fed5a4a799328fbc2f0bae623403255bf7>
 
 ### Fixes
@@ -45,6 +46,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/b545f
 
 ## 6.10.2 - April 7, 2024
 Link: <https://lcedit.com/top50/>
+
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/213139173bdda86dd08f42ab3df853bf0f13e027>
 
 ### Changes
