@@ -81,7 +81,7 @@ Github commit: <https://github.com/livecountsedit/livecountsedit.github.io/commi
 - Comma and negative sign not changing color when odometer update colors are set
 - Difference counters weren't in the same font as the regular counters
 
-## 6.10.0 - Aoril 6, 2024
+## 6.10.0 - April 6, 2024
 Top 50 Update
 
 Link: <https://lcedit.com/top50/>
