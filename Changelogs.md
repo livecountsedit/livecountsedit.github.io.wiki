@@ -22,6 +22,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/bb2d1
 - Huge thanks to Weiyu for helping fix a few things on other counters!
     - Avatar on right side of compare mode on Akshatmittal was not working
     - YouTube icon was missing on SocialBlade
+    - Trophy icon was missing on Akshatmittal compare
 
 ## 6.10.4 - May 12, 2024
 Link: <https://lcedit.com/top50/>
