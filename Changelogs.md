@@ -5,6 +5,30 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.0 - June 18, 2024
+
+Link: <https://lcedit.com/livecountsedit>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/b5c3b4ce4f1494f56a71f0eebd87bc4c774d89cf>
+
+### Changes
+- This only affects the Livecountsedit individual counter (not compare, no other themes, no top 50) as of now.
+- Improved the UI
+- Added import and export data (currently does not support v6 save files such as those from YT Studio and Top 50, but that will change in the future)
+- Added mean/standard deviation gain as well as custom distribution
+- Added banner blur amount setting
+- Added refresh count button
+- Added advanced settings
+    - Max chart values
+    - Animation duration
+    - Minimum and maximum count
+    - Animation type
+    - Update interval
+    - Update probability (this will be how update intervals can be randomized)
+- Pause button
+- Check version button
+
+
 ## 6.10.5 - June 15, 2024
 
 Link: <https://lcedit.com/studio/>
