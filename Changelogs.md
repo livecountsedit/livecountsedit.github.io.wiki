@@ -17,7 +17,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/00033
     - Has a status indicator to indicate if it is working properly
     - Also has an update now button
     - Overestimation leeway: This decides what to do if your count overestimates the API (for example, you put 124M or more when YouTube's API says 123M). This amount is the percent of the way it will go back down: for example setting overestimation leeway to 10 will result in the count being 123.9M, setting to 50 will result in 123.5M, and setting to 100 will result in the count going all the way back down to 123M. Setting to 0 will result in 123,999,999. Note that the counter gains before updating on screen, so the count can still appear to go over.
-- Public and private saves (public saves have the API key removed, private saves do)
+- Public and private saves (public saves have the API key removed, private saves include the API key)
 - Shortened the version check message
 - **API update settings are saved separately from the main settings, so clicking "Save settings" will NOT update the API settings. You must click "Save API settings" to save those.**
 
