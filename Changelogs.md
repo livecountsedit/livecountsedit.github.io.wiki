@@ -5,6 +5,26 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.2 - June 23, 2024
+
+Link: <https://lcedit.com/livecountsedit>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/a1b2feea5a97fccf97b3c7dc5518543bb59c695e>
+
+### Changes:
+- Added two new methods for displaying updates in the top 50
+    - Waterfall: This will show the updates in a waterfall style, where it updates 1 at a time accross the page
+    - Random: This will show the updates in a random order
+- Added a way to display the fire icon next to multiple fast channels as long as they gain more than a set threshold
+- Added a way to select what icon (or text) to display for the fastest/slowest channel(s)
+- Shortened the version check message
+
+### Fixes
+- Fixed a bug with selection in the top 50 counter
+- Implemented a *temporary* fix for the main counter in YouTube Studio appearing too far up
+- *Potentially* fixed an issue where API updates didn't work with multiple channels in the top 50 counter
+- If you find any more issues, please report them in the [Livecountsedit Discord server](https://discord.gg/Uke3tdtYnD).
+
 ## 7.0.1 - June 18, 2024
 
 Link: <https://lcedit.com/livecountsedit>
