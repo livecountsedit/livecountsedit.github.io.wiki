@@ -23,6 +23,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/a1b2f
 - Fixed a bug with selection in the top 50 counter
 - Implemented a *temporary* fix for the main counter in YouTube Studio appearing too far up
 - *Potentially* fixed an issue where API updates didn't work with multiple channels in the top 50 counter
+- Fixed the Lato font not appearing on home page
 - If you find any more issues, please report them in the [Livecountsedit Discord server](https://discord.gg/Uke3tdtYnD).
 
 ## 7.0.1 - June 18, 2024
