@@ -5,9 +5,23 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.3 - July 4, 2024
+Link: <https://lcedit.com/livecountsedit>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/5d1d1214257997886721007a583707cd9bb84192>
+
+### Changes
+- Added an option for offline gains
+    - This makes it so that when the counter updates, it gains as if it were gaining the entire time it was paused or not open. For example, if the counter was at 1,000 and was gaining at a rate of 10/min, then after the counter has been paused or closed for 30 minutes and updates, it will be at 1,300. This only takes effect if the counter has been paused or closed for at least 10 update intervals (default: 10 x 2 sec = 20 sec)
+- API updates now happen after the counter gains, so you shouldn't see the count go over the range of the API count (For example, if API count is 123M, your counter should now only show numbers between 123,000,000 and 123,999,999 even if you have a really high gain)
+
+### Fixes
+- The new lines in the custom distribution got deleted after reloading
+- Decimals being able to show in the count when abbreviated mode is enabled and count is less than 100
+
 ## 7.0.2 - June 23, 2024
 
-Link: <https://lcedit.com/livecountsedit>
+Link: <https://lcedit.com/top50>
 
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/a1b2feea5a97fccf97b3c7dc5518543bb59c695e>
 
