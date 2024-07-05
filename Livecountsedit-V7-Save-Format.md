@@ -5,7 +5,8 @@ Table of save versions
 |Save version|Livecountsedit version(s)|
 |------------|-------------------------|
 |`1`|`v7.0.0`|
-|`2`|`v7.0.1`|
+|`2`|`v7.0.1-2`|
+|`3`|`v7.0.3`|
 
 Save data
 
@@ -39,6 +40,8 @@ Counter
 |`chartData`|`array`|`[]`|The data of the chart associated with this counter. If `settings.keepChartData` is `false`, this data is discarded upon loading.
 |`id`|`number`||The numeric counter ID.
 |`gain`|`number`|`0`|The amount that the counter gained by in the last update.
+|`lastAPICount`|`number` or `null`|`null`|The API count from the last time the API was checked, or `null` if API updates are disabled. (v7.0.3+)
+|`leeway`|`number`|`0`|Same as API update overestimation leeway (v7.0.3+)
 |`settings`|`object`||The counter settings.
 
 Counter settings
@@ -69,6 +72,7 @@ Counter settings
 |`meanRate`|`number`|`0`|The mean gain rate of the counter, used when `gainType` is `1` (normal distribution)
 |`min`|`number`|`0`|The minimum value the counter can display.
 |`minRate`|`number`|`0`|The minimum gain rate of the counter, used when `gainType` is `0` (uniform distribution)
+|`offlineGains`|`boolean`|`false`|Whether or not to enable offline gains. Offline gains cause the counter to gain as if it were gaining during the entire time the counter was paused or not open, given that this amount of time is at least ten times the update interval. 
 |`showBanner`|`boolean`|`false`|Whether or not to show the banner
 |`showChart`|`boolean`|`false`|Whether or not to show the chart (if there is one, then it will still be updating even when hidden)
 |`showFooter`|`boolean`|`false`|Whether or not to show the footer text
