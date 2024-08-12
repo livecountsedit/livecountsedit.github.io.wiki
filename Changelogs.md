@@ -5,6 +5,20 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.4 - August 11, 2024
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/f32f9cff55861c851b89653179b54ed34125ba19>
+
+### Changes
+- Added copyright/fair use disclaimers on the main page, as well as all fake counters based off websites we don't own (Livecounts.net, Social Blade, Akshatmittal, YT Studio), for good measure
+- You can now change the icon on Social Blade theme: choose between YouTube, Twitch, Twitter, and none
+- Added a note on the Livecountsedit counter that offline gains currently do not work
+- The counter setting on YT Studio now has 0 in the text box by default
+- Additionally, an old version of the YT Studio theme from before the odometer update (v6.10.5) is now available at <https://lcedit.com/studio/old>. This is for those that are experiencing the issue where the counter doesn't appear in the correct spot (known to happen on Safari)
+
+### Fixes
+- The settings menu was messily aligned on the Social Blade and YT Studio themes
+- Undefined count on YT Studio
+
 ## 7.0.3 - July 4, 2024
 Link: <https://lcedit.com/livecountsedit>
 
