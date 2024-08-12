@@ -18,6 +18,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/f32f9
 ### Fixes
 - The settings menu was messily aligned on the Social Blade and YT Studio themes
 - Undefined count on YT Studio
+- [Additional Patch](https://github.com/livecountsedit/livecountsedit.github.io/commit/8e03e3cc6535d809fb37c9fabcdb411b2a5e2265): A .0 appears in the YT Studio graph labels when the count is below 1000
 
 ## 7.0.3 - July 4, 2024
 Link: <https://lcedit.com/livecountsedit>
