@@ -1,7 +1,7 @@
 ## Before Trying New Updates
 If changes don't seem to have taken effect or the website seems broken, try the steps outlined [here](https://github.com/livecountsedit/livecountsedit.github.io/wiki/New-Updates-Not-Working%3F).
 
-To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://discord.gg/Uke3tdtYnD). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
+To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://lcedit.com/about/discord.html). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
@@ -53,7 +53,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/a1b2f
 - Implemented a *temporary* fix for the main counter in YouTube Studio appearing too far up
 - *Potentially* fixed an issue where API updates didn't work with multiple channels in the top 50 counter
 - Fixed the Lato font not appearing on home page
-- If you find any more issues, please report them in the [Livecountsedit Discord server](https://discord.gg/Uke3tdtYnD).
+- If you find any more issues, please report them in the [Livecountsedit Discord server](https://lcedit.com/about/discord.html).
 
 ## 7.0.1 - June 18, 2024
 
@@ -73,7 +73,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/00033
 
 ### Fixes
 - Some issues related to stuff not updating on import or update intervals not clearing
-- If you find any more issues, please report them in the [Livecountsedit Discord server](https://discord.gg/Uke3tdtYnD).
+- If you find any more issues, please report them in the [Livecountsedit Discord server](https://lcedit.com/about/discord.html).
 
 ## 7.0.0 - June 18, 2024
 
