@@ -20,6 +20,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/83123
 
 ### Fixes
 - When importing data, the design of the page was redrawn incorrectly, leading to issues such as images becoming gigantic
+- Resetting on Top 50 would reset data for the entire site, instead of just Top 50
 
 ## 7.0.4 - August 11, 2024
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/f32f9cff55861c851b89653179b54ed34125ba19>
