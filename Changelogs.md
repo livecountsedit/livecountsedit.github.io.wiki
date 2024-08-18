@@ -5,6 +5,22 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.5 - August 17, 2024
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/8312351a04e2263073f2a6e173a75ef97d3c4d1f>
+
+### Changes
+- Added public saves to Top 50
+    - Public saves are safe to share publicly with others and in the [Livecountsedit Discord server](https://lcedit.com/about/discord.html) for when we need it to help you. Public saves remove the UUID of the save, and remove the URL, body, and headers of the API update settings. Private saves will include all of these data, so be careful not to share private saves with people you do not trust.
+- The "Load Save (From Other Counter)" button is now labelled "Load Save (From YT Studio)"
+- The "Prepend 0 To Ranks Less Than 100" option is now labelled "Add Leading Zeros on Ranks"
+- Added a "Reset All Data" button that can be seen after scrolling down on the main page
+- Added a warning and a link to [an article](https://github.com/livecountsedit/livecountsedit.github.io/wiki/Problems-with-Local-Storage) if your local storage is too large or has errors
+
+### Fixes
+- When importing data, the design of the page was redrawn incorrectly, leading to issues such as images becoming gigantic
+
 ## 7.0.4 - August 11, 2024
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/f32f9cff55861c851b89653179b54ed34125ba19>
 
