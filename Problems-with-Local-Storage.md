@@ -13,4 +13,4 @@ If you uploaded large images for other counters that use save data, remember to 
 
 ## Report a Bug or Issue
 
-After saving the data in the browser, if this error persists, then it could be the result of a bug. If that's the case, please report it in the [Livecountsedit Discord server](https://lcedit.com/about/discord).
+After saving the new data in the browser, if this error persists, then it could be the result of a bug. If that's the case, please report it in the [Livecountsedit Discord server](https://lcedit.com/about/discord).
