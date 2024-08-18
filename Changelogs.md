@@ -5,6 +5,18 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.6 - August 18, 2024
+Link: <https://lcedit.com/livecountsedit>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/6e9993e294c015a7e63a104a0ae7b9c2049638b7>
+
+### Changes
+- The Livecountsedit theme now uses proper info icons instead of an info icon Unicode character, so they should no longer appear as boxes if your device's Unicode sucks.
+
+### Fixes
+- Offline gains on the Livecountsedit theme are finally fixed! It took me way too long to realize that the fix was just adding one line of code, lol
+
+
 ## 7.0.5 - August 17, 2024
 Link: <https://lcedit.com/top50>
 
