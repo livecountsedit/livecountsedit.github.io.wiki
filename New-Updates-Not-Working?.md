@@ -16,4 +16,4 @@ Check the "Cached images and files" box. Be sure to uncheck everything else you 
 ![](https://i.imgur.com/rGk8CWc.png)
 
 ## Report a Bug or Issue
-We make mistakes, so there might be a bug or an issue with the new update. If you have tried all the previous steps and it still doesn't seem to work, please report it in the [Livecountsedit Discord server](https://discord.gg/Uke3tdtYnD) in the lcedit-bugs forum channel.
+We make mistakes, so there might be a bug or an issue with the new update. If you have tried all the previous steps and it still doesn't seem to work, please report it in the [Livecountsedit Discord server](https://lcedit.com/about/discord) in the lcedit-bugs forum channel.
