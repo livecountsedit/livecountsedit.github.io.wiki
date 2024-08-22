@@ -18,7 +18,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/35fb0
 
 ## Fixes
 - Removed the redundant https://lcedit.com/compare which used to lead to a broken version of Akshatmittal compare
-- [Hotfix](https://github.com/livecountsedit/livecountsedit.github.io/commit/22e499cc11e8ad144d7ecf0eda6ce4f60ef386d7) The update interval box for the affected counters no longer have a default value in them on load. This is due to the fact that this number needs to "change" in order for settings to apply due to how these counters work right now. The absolute mess of a code for these counters will be basically completely rewritten when they receive the v7 features.
+- [Hotfix](https://github.com/livecountsedit/livecountsedit.github.io/commit/22e499cc11e8ad144d7ecf0eda6ce4f60ef386d7): The update interval box for the affected counters no longer have a default value in them on load. This is due to the fact that this number needs to "change" in order for settings to apply due to how these counters work right now. The absolute mess of a code for these counters will be basically completely rewritten when they receive the v7 features.
 
 ## 7.0.6 - August 18, 2024
 Link: <https://lcedit.com/livecountsedit>
