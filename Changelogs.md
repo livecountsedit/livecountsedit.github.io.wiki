@@ -5,6 +5,20 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.7 - August 21, 2024
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/35fb0da168e8a34388cb7518b62e486ecc87d37d>
+
+### Changes
+- Added a "Show Chart" option in the Social Blade theme to toggle the chart on and off.
+- In all Akshatmittal counters, Livecountsedit view and compare counters, Livecounts.net theme, and Social Blade theme:
+    - Input boxes are filled with default values instead of being blank on load
+    - "Per Every" was relabeled "Update Interval" because that's what this setting sets on these counters
+    - "Sub Gain Rate In" was relabeled "Sub Gain Rate Per 1" to make it more clear what this setting does
+- Added labels to options Livecounts.net theme and removed the broken "Back to Livecountsedit" link
+
+## Fixes
+- Removed the redundant https://lcedit.com/compare which used to lead to a broken version of Akshatmittal compare
+
 ## 7.0.6 - August 18, 2024
 Link: <https://lcedit.com/livecountsedit>
 
