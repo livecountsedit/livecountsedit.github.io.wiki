@@ -5,6 +5,15 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.8 - August 24, 2024
+Link: <https://lcedit.com/livecountsedit>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/e40fef8482d11c9bf5bf18ba324fbbfa5859a355>
+
+### Changes:
+- Technical only: The menu options are now specified in a JSON file (<https://lcedit.com/livecountsedit/lcedit.json>) and then drawn on the page accordingly, instead of being included in the page's HTML file.
+- There are no content changes, but if any bugs were introduced as a result of this change, please report them in the [Livecountsedit Discord server](https://lcedit.com/about/discord.html).
+
 ## 7.0.7 - August 21, 2024
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/35fb0da168e8a34388cb7518b62e486ecc87d37d>
 
