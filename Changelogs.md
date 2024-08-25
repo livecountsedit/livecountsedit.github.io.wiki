@@ -5,6 +5,19 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.9 - August 24, 2024
+Link: <https://lcedit.com/livecountsedit>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/4a431dc59ae12e884ee7450d33c258a40fd4de66>
+
+### Changes
+- Adds fonts to the Livecountsedit counter. The settings for fonts can be found in the "Styles" tab.
+- Seven options for fonts: Default, Serif, Sans Serif, Monospace, and Math use the fonts as defined in your browser. Custom (System) tries to use the custom font defined in the "Font" box, assuming the font is installed on your system so you can use it. Custom (Google Fonts) tries to import the specified custom font from [Google Fonts](https://fonts.google.com/) and then use it. Note that if a font doesn't exist, your browser will automatically use the default font.
+- Font weight: Change how bolded the counter is. This only affects the number of the counter and not the title, footer, etc.
+
+### Fixes
+- The font for the options menu is now Lato, which didn't show up before because the import from Google Fonts was missing.
+
 ## 7.0.8 - August 24, 2024
 Link: <https://lcedit.com/livecountsedit>
 
