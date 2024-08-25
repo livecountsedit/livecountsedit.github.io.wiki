@@ -13,7 +13,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/4a431
 ### Changes
 - Adds fonts to the Livecountsedit counter. The settings for fonts can be found in the "Styles" tab.
 - Seven options for fonts: Default, Serif, Sans Serif, Monospace, and Math use the fonts as defined in your browser. Custom (System) tries to use the custom font defined in the "Font" box, assuming the font is installed on your system so you can use it. Custom (Google Fonts) tries to import the specified custom font from [Google Fonts](https://fonts.google.com/) and then use it. Note that if a font doesn't exist, your browser will automatically use the default font.
-- Font weight: Change how bolded the counter is. This only affects the number of the counter and not the title, footer, etc.
+- Font weight: Change how bolded the counter is. This only affects the number of the counter and not the title, footer, etc. Note that not all font weights are supported on all fonts.
 
 ### Fixes
 - The font for the options menu is now Lato, which didn't show up before because the import from Google Fonts was missing.
