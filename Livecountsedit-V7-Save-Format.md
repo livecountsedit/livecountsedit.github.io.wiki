@@ -7,7 +7,8 @@ Table of save versions
 |`1`|`v7.0.0`|
 |`2`|`v7.0.1-2`|
 |`3`|`v7.0.3-8`|
-|`4`|`v7.0.9+`|
+|`4`|`v7.0.9`|
+|`5`|`v7.0.10`|
 
 Save data
 
@@ -76,7 +77,9 @@ Counter settings
 |`meanRate`|`number`|`0`|The mean gain rate of the counter, used when `gainType` is `1` (normal distribution)
 |`min`|`number`|`0`|The minimum value the counter can display.
 |`minRate`|`number`|`0`|The minimum gain rate of the counter, used when `gainType` is `0` (uniform distribution)
-|`offlineGains`|`boolean`|`false`|Whether or not to enable offline gains. Offline gains cause the counter to gain as if it were gaining during the entire time the counter was paused or not open, given that this amount of time is at least ten times the update interval. (v7.0.3+)
+|`numberFormat`|`string`|`,ddd`|The number format.
+|`offlineGains`|`boolean`|`false`|Whether or not to enable offline gains. Offline gains cause the counter to gain as if it were gaining during the entire time the counter was paused or not open, given that this amount of time is at least ten times the update interval.
+|`reverseAnimation`|`boolean`|`false`|Whether or not to reverse the direction of the odometer animation
 |`showBanner`|`boolean`|`false`|Whether or not to show the banner
 |`showChart`|`boolean`|`false`|Whether or not to show the chart (if there is one, then it will still be updating even when hidden)
 |`showFooter`|`boolean`|`false`|Whether or not to show the footer text
