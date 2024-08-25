@@ -5,6 +5,21 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.10 - August 25, 2024
+Link: <https://lcedit.com/livecountsedit>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c1ec18e6a82ccfb84d464e4a80a4feaf02c860cb>
+
+### Changes
+- Number format option: This changes what is used as a thousands separator (comma, dot, space, or none)
+- Reverse animation option: If enabled, the counter will animate downward when going up and animate upward when going down.
+- Added a "minimal" animation type: This makes the odometer transition directly to the final digit without that ribbon of digits in between.
+### Fixes
+- Font weight got removed when counter gained
+- Technical: Fixed an issue with odometer class names gaining a redundant space every time it updates
+- Possible HTML injection issue with custom fonts
+- The "count" input box could be auto filled in with decimals when loading a save
+
 ## 7.0.9 - August 24, 2024
 Link: <https://lcedit.com/livecountsedit>
 
