@@ -6,7 +6,8 @@ Table of save versions
 |------------|-------------------------|
 |`1`|`v7.0.0`|
 |`2`|`v7.0.1-2`|
-|`3`|`v7.0.3-6`|
+|`3`|`v7.0.3-8`|
+|`4`|`v7.0.9+`|
 
 Save data
 
@@ -59,6 +60,9 @@ Counter settings
 |`counterColor`|`color`|`#000000`|The default color of the counter.
 |`customRate`|`string`||The custom distribution setting, where each line has the form of `Min,Max,Weight`, where Min is the minimum gain, Max is the maximum gain, and Weight is the relative probability of choosing this category. For example: `123,456,1` and `69,420,2` on a new line will cause the counter to gain a random amount from 123 to 456 a third of the time, and a random amount from 69 to 420 two thirds of the time.
 |`downColor`|`color`|`#000000`|The color of the counter when it is counting down. Set to the same as `counterColor` to effectively disable.
+|`font`|`string`|`Arial, Helvetica, sans-serif`|The custom font for the counter.|
+|`fontType`|`number`|`5`|The font setting: `0` = standard font, `1` = serif font, `2` = sans-serif font, `3` = monospace font, `4` = mathematical font as defined by your browser. `5` uses a custom font assuming it is installed on your system. `6` imports a font from Google Fonts.
+|`fontWeight`|`number`|`400`|The font weight. Note that not all font weights are supported on every font. `100` = thin, `200` = extra light, `300` = light, `400` = regular, `500` = medium, `600` = semi-bold, `700` = bold, `800` = extra bold, `900` = black
 |`footer`|`string`||The footer text of the counter.
 |`footerColor`|`color`|`#000000`|The color of the footer text.
 |`gainPer`|`number`|`2`|The amount of time in seconds the counters gain per. Default `2`, which makes the gain rates in per default 2 second update interval. Set to `1` for gains in per second, `60` for gains in per minute, and `3600` for gains in per hour. Minimum `0.001`.
