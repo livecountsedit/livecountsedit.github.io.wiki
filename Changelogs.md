@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.11 - August 27, 2024
+Link: <https://lcedit.com/livecountsedit>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/cdecf0d385c7888f6c1d4f043e4b3f0078847a70>
+
+Fixes:
+- Banner option was missing
+
 ## 7.0.10 - August 25, 2024
 Link: <https://lcedit.com/livecountsedit>
 
