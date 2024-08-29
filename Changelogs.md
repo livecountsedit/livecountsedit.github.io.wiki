@@ -5,12 +5,20 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.0.12 - August 28, 2024
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/7fdb0d6ddc2f51afbc5e2f31475662ac68417686>
+
+### Fix:
+- The sub gap counter appeared outside of the box for horizontal top 10, 25, and 50.
+
 ## 7.0.11 - August 27, 2024
 Link: <https://lcedit.com/livecountsedit>
 
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/cdecf0d385c7888f6c1d4f043e4b3f0078847a70>
 
-Fixes:
+### Fix:
 - Banner option was missing
 
 ## 7.0.10 - August 25, 2024
