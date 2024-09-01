@@ -7,8 +7,9 @@ Want to help contribute? Make a pull request at the [Livecountsedit Github repos
 
 ## 7.1.0 - August 31, 2024
 Link: <https://lcedit.com/livecountsnet>
+Link: <https://lcedit.com/top50>
 
-Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/76070da582dc5c30efa5038e06025e437225a13b>
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/69e8574781627f89931dad764297e96239293834>
 
 ### Changes:
 - Livecounts.net theme now has v7 features
@@ -18,7 +19,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/76070
 - For manual updates without opening the menu, use the input box at the bottom left.
 - Pressing "Subscribe!" on the Livecounts.net theme will add 1 to the count. This was a suggestion from years ago (I'm talking Livecountsedit v3 era). This can be toggled under Advanced Settings.
 - There is now a warning when importing saves between different v7 counters.
-
+- Top 50 now has a way to change the box border radius.
 ### Fixes:
 - The small counter (that is only visible when aspect ratio is less than 5:3) that shows how many subs until the next "goal" now works.
 
