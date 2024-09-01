@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.1.2 - September 1, 2024
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/4e655fad93a472b35d56d7599d5413008ce7741c>
+
+### Changes:
+- Box border radius on top 50 is now renamed to box border roundness. It ranges from 0% (completely rectangular) to 100% (pill shaped with circular ends) instead of becoming an oval at 50%. Note that box border roundness is not capped at 50%, unlike image border radius.
+
 ## 7.1.1 - August 31, 2024
 Link: <https://lcedit.com/top50>
 
