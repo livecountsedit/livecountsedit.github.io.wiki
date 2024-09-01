@@ -5,6 +5,23 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.1.0 - August 31, 2024
+Link: <https://lcedit.com/livecountsnet>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/76070da582dc5c30efa5038e06025e437225a13b>
+
+### Changes:
+- Livecounts.net theme now has v7 features
+    - Open the menu by clicking the three bars at the bottom right (which was where the settings were in the original Livecounts.net)
+    - The banner, footer, and chart features are not available in the Livecounts.net theme.
+    - Note: avatar will only show if the window's aspect ratio is less than 6:5. This is how it was on the original Livecounts.net when it was still up.
+- For manual updates without opening the menu, use the input box at the bottom left.
+- Pressing "Subscribe!" on the Livecounts.net theme will add 1 to the count. This was a suggestion from years ago (I'm talking Livecountsedit v3 era)
+- There is now a warning when importing saves between different v7 counters.
+
+### Fixes:
+- The small counter (that is only visible when aspect ratio is less than 5:3) that shows how many subs until the next "goal" now works.
+
 ## 7.0.12 - August 28, 2024
 Link: <https://lcedit.com/top50>
 
