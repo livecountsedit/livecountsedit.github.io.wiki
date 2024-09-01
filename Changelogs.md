@@ -16,7 +16,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/76070
     - The banner, footer, and chart features are not available in the Livecounts.net theme.
     - Note: avatar will only show if the window's aspect ratio is less than 6:5. This is how it was on the original Livecounts.net when it was still up.
 - For manual updates without opening the menu, use the input box at the bottom left.
-- Pressing "Subscribe!" on the Livecounts.net theme will add 1 to the count. This was a suggestion from years ago (I'm talking Livecountsedit v3 era)
+- Pressing "Subscribe!" on the Livecounts.net theme will add 1 to the count. This was a suggestion from years ago (I'm talking Livecountsedit v3 era). This can be toggled under Advanced Settings.
 - There is now a warning when importing saves between different v7 counters.
 
 ### Fixes:
