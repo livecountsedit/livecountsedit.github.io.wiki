@@ -8,7 +8,8 @@ Table of save versions
 |`2`|`v7.0.1-2`|
 |`3`|`v7.0.3-8`|
 |`4`|`v7.0.9`|
-|`5`|`v7.0.10`|
+|`5`|`v7.0.10-12`|
+|`6`|`v7.1.0+`|
 
 Save data
 
@@ -20,7 +21,8 @@ Save data
 |`lastSaved`|`number`||The Unix timestamp in milliseconds of when the save was last saved.
 |`paused`|`boolean`|`false`|Whether or not everything is paused.
 |`private`|`boolean`|`true`|Whether or not this save is a private save. This must be true to enable `allowHTML` and to import data such as API keys.
-|`saveType`|`number`||A number that indicates which counter the save was exported from. The v7 save format is currently only being used by the Livecountsedit counter, which uses `1`.
+|`project`|`string`|`livecountsedit`|Always "livecountsedit" for Livecountsedit.
+|`saveType`|`number`||A number that indicates which counter the save was exported from. The v7 save format is currently only being used by the Livecountsedit counter, which uses `1`, and the Livecounts.net counter, which uses `2`.
 |`title`|`string`|`save`|The file name that is given to the save when exporting.
 |`updateInterval`|`number`|`2`|The time between on-screen counter updates in seconds. The minimum is `0.001` and the maximum is `(2^31 - 1)/1000`.
 |`updater`|`number`|`0`|The interval ID of the counter updater, or `0` if there is none.
@@ -71,6 +73,7 @@ Counter settings
 |`imageFile`|`file`||Used temporarily when the avatar image is added using "Choose File." This is converted to a data URI and stored in `imageURL` upon loading.
 |`imageURL`|`string`||The URL of the avatar image.
 |`keepChartData`|`boolean`|`false`|Whether or not to keep the chart's data upon reloading.
+|`lcNetSubButton`|`boolean`|`false`|Only has an effect on Livecounts.net theme. If true, clicking the "Subscribe!" button adds 1 to the count.
 |`max`|`number`|`2^53 - 1`|The value at which the counter is capped at.
 |`maxChartValues`|`number`|`450`|The maximum number of data points stored in the chart. Default `450`, which with the default 2 second update interval shows data for the past 15 minutes.
 |`maxRate`|`number`|`0`|The maximum gain rate of the counter, used when `gainType` is `0` (uniform distribution)
@@ -108,3 +111,10 @@ Some counters have defaults different from the regular defaults.
 |`showFooter`|`true`|
 |`titleColor`|`#ffffff`|
 |`upColor`|`#ffffff`|
+
+### Livecounts.net counter
+|JSON Key|Default Value|
+|--------|-------------|
+|`bgColor`|`#d0e4fe` (a pale blue)|
+|`imageURL`|`https://lcedit.com/default.png`|
+|`lcNetSubButton`|`true`|
