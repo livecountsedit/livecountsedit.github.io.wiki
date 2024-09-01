@@ -5,6 +5,23 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.1.3 - September 1, 2024
+Link: <https://lcedit.com/livecountsedit>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/d4c33b763bed1d54f805ad4c2205ec2cfd8efc2d>
+
+### Changes
+- A "Toggle Fullscreen" button on Livecountsedit theme
+    - In fullscreen mode, the counter area takes up the entire width of the page and the background color becomes the background of the entire page.
+- Added an option to toggle the chart grid and labels
+- Added an option to toggle the "lcedit.com" label
+- Added an option to change the color of the chart's grid, labels, and the "lcedit.com" label
+
+### Fixes
+- Background color on the Livecountsedit theme didn't fill the whole counter area
+- Unchecking "Show avatar" on the Livecounts.net theme didn't hide the avatar
+- Disabling the banner on the Livecountsedit theme would push the avatar too far up
+
 ## 7.1.2 - September 1, 2024
 Link: <https://lcedit.com/top50>
 
