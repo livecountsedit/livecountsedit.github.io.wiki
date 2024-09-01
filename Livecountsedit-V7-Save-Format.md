@@ -132,6 +132,11 @@ number or null - Introduced in save version `3`
 
 The API count from the last time the API was checked, or `null` if API updates are disabled.
 
+## counter.lastUpdated
+number - Introduced in save version `3`
+
+The Unix timestamp in milliseconds of when the counter was last updated.
+
 ## counter.leeway
 number - Introduced in save version `3`
 
