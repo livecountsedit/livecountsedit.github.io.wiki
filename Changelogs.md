@@ -5,6 +5,17 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.1.4 - September 2, 2024
+Link: <https://lcedit.com/livecountsnet>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c64fd47c61acce9b8c051f2a1dd51e20c738f044>
+
+### Changes
+- The default maximum value for the counter is now 9,999,999,999 (which is usually the maximum that fits on one line for the livecounts.net theme)
+
+### Fixes
+- Setting the count using the box at the bottom left corner, or using the "Subscribe" button would cause the counter to gain (e.g. if the gain was 20 per update interval, setting the count to 10 would result in 30 showing up on the screen). This is now fixed.
+
 ## 7.1.3 - September 1, 2024
 Link: <https://lcedit.com/livecountsedit>
 
