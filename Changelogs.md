@@ -4,6 +4,19 @@ If changes don't seem to have taken effect or the website seems broken, try the 
 To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://lcedit.com/about/discord.html). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
+
+## 7.1.6 - September 7, 2024
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/4adabea896fc6117c895bcd5f05d243cd78e97ae>
+
+### Changes
+- Added a "Vertically Center Ranks" option.
+
+### Fixes
+- Sub gaps would be enabled by default when importing a save (most likely a save from pre-6.10) that doesn't have the show differences option in it, when it should be disabled by default
+- Technical: removed an unused (and misspelled, lol) key called "visulization". It won't be deleted if you import any old saves, it just won't be there in new saves.
+
 ## 7.1.5 - September 6, 2024
 Link: <https://lcedit.com/livecountsnet>, <https://lcedit.com/livecountsedit>
 
