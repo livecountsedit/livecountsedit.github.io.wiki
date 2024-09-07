@@ -16,6 +16,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/97ab0
 - The gain type and font type did not update the form correctly when directly importing from a save
 - The save version of a save was stuck on whatever version the save was created in
 - Custom rates: putting a symbol or additional characters after the weight (e.g. "1,2,5%") would work for regular gains but not for offline gains
+- The "count" input box could be auto filled in with decimals when directly importing a save
 
 ## 7.1.4 - September 2, 2024
 Link: <https://lcedit.com/livecountsnet>
