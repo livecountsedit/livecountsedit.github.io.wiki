@@ -4,6 +4,15 @@ If changes don't seem to have taken effect or the website seems broken, try the 
 To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://lcedit.com/about/discord.html). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
+## 7.1.5 - September 6, 2024
+
+### Changes
+- An error now shows up when trying to save an invalid custom distribution
+
+### Fixes
+- The gain type and font type did not update the form correctly when directly importing from a save
+- The save version of a save was stuck on whatever version the save was created in
+- Custom rates: putting a symbol or additional characters after the weight (e.g. "1,2,5%") would work for regular gains but not for offline gains
 
 ## 7.1.4 - September 2, 2024
 Link: <https://lcedit.com/livecountsnet>
