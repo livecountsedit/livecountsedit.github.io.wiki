@@ -5,6 +5,24 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.2 - September 15, 2024
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/ace6e42ab0fc3fc1b5e622098a6659006e036ed8>
+
+### Changes
+- Added a Fire Icons to the Top 50 (due to very popular request)
+    - This will show a fire icon next to the any channels that meet the threshold set in the settings
+    - The fire icon has many customization options, including the ability to change the icon itself
+
+## 7.1.7 - September 15, 2024
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/0ed2c01c64032e5005f85ac0d3b6ba52e2dc555b>
+
+### Fixes
+- Fixes an issue with the quick select where it wouldn't work if the channel id had an "_" in it
+
 ## 7.1.6 - September 7, 2024
 Link: <https://lcedit.com/top50>
 
