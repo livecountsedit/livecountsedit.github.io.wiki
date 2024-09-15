@@ -11,7 +11,7 @@ Link: <https://lcedit.com/top50>
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/ace6e42ab0fc3fc1b5e622098a6659006e036ed8>
 
 ### Changes
-- Added a Fire Icons to the Top 50 (due to very popular request)
+- Added Fire Icons to the Top 50 (due to very popular request)
     - This will show a fire icon next to the any channels that meet the threshold set in the settings
     - The fire icon has many customization options, including the ability to change the icon itself
 
