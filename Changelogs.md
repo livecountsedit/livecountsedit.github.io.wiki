@@ -5,6 +5,20 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.2.1 - September 15, 2024
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/db8afa101a9bf353595c94b6520f360c3da54a6d>
+
+### Changes
+- Due to there being numerous issues with fire icons, the fire icons section is now marked with "BETA"
+
+### Fixes
+- Fixes critical issue with counter not working when using an old save that didn't include fire icon options
+- [Additional Patch](https://github.com/livecountsedit/livecountsedit.github.io/commit/bb82014e9cdec5dd217345f7b33dcf02383b2479): Fire icons vulnerable to HTML injection
+- [Additional Patch 2](https://github.com/livecountsedit/livecountsedit.github.io/commit/51e129cd81c1ff2d184858ece846045a84f07c63): The "include" part of fire icons still vulnerable to HTML injection
+- Technical: Livecounts.net theme's old index.js file was accidentally brought back
+
 ## 7.2 - September 15, 2024
 Link: <https://lcedit.com/top50>
 
