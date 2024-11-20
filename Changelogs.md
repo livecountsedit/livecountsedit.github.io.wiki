@@ -4,6 +4,14 @@ If changes don't seem to have taken effect or the website seems broken, try the 
 To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://lcedit.com/about/discord.html). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
+## 7.2.5 - November 20, 2024
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/5dc8f87d0cc090b53b8cf34a418fa97778a76ddd>
+
+### Fixes
+- Fixed fire emojis displaying all that fit threshold instead of the largest.
+
 ## 7.2.4 - September 17, 2024
 Link: <https://lcedit.com/top50>
 
