@@ -4,6 +4,42 @@ If changes don't seem to have taken effect or the website seems broken, try the 
 To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://lcedit.com/about/discord.html). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
+
+## 7.3 - February 5, 2025
+Link: <https://lcedit.com/top50>
+
+Commit: <>
+
+### Changes
+- Updated the animated top 10 sort (still in beta)
+- Changed how subgaps work
+    - Allowed sub gaps to be moved
+    - Allowed images to be added as well as shaken
+    - Allowed the color of sub gaps to be altered
+- Added presets for "top 200"
+- Added a method to merge old and outdated saves into new current ones
+- Added a way to alter rank sizes
+- Added a way to alter the spacing around the cards
+- Added a method to set a card's background color when adding or editing it
+- Added a way for card's background colors to change based on if they gain or lose subscribers
+- Added "force updates" for API updates which now allowed you to directly use live estimations within your top lists
+- Added MDM style fire icons (on the left side of a card)
+    - Fire icons can now be edited
+    - Fire icons now use their own priority which can also now be altered
+    - Added "methods" to fire icons which allow you to pick how the threshold is met (<=, ==, >=, !=)
+    - Added "hourly" as a method for meeting the new thresholds
+    - Added a button to import MDM's fire icons
+- Added a confirmation when importing a save file
+
+### Fixes
+- Fixed any issue which caused lag when a user attempted to edit a channel with an uploaded avatar
+- Fixed vertical centering on ranks not working
+- Fixed an issue with audits and the way they were assigned
+- Fixed importing API updates (from Mixerno) (est/abb)
+- Removed scaling and border radius from fire icons.
+- Removed multiple fastest channels (fires replace it)
+- Removed Popup Menus
+
 ## 7.2.5 - November 20, 2024
 Link: <https://lcedit.com/top50>
 
