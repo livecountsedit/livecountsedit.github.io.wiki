@@ -8,7 +8,7 @@ Want to help contribute? Make a pull request at the [Livecountsedit Github repos
 ## 7.3 - February 5, 2025
 Link: <https://lcedit.com/top50>
 
-Commit: <>
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c44a8c85c4f01c6ab19f710a23a02487eab23b07>
 
 ### Changes
 - Updated the animated top 10 sort (still in beta)
