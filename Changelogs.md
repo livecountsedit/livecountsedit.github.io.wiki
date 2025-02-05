@@ -36,6 +36,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c44a8
 - Fixed vertical centering on ranks not working
 - Fixed an issue with audits and the way they were assigned
 - Fixed importing API updates (from Mixerno) (est/abb)
+- Fixed NightBot !subs command not working
 - Removed scaling and border radius from fire icons.
 - Removed multiple fastest channels (fires replace it)
 - Removed Popup Menus
