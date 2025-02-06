@@ -4,6 +4,21 @@ If changes don't seem to have taken effect or the website seems broken, try the 
 To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://lcedit.com/about/discord.html). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
+## 7.3.1 - February 6, 2025
+Link: <https://lcedit.com/top50>
+
+Commit: <>
+
+### Changes
+- Added a threshold option to the differences so they don't always appear
+- Added custom card styling
+- Added Google Ads to pages
+
+### Fixes
+- Fixed inputs not having types (like numbers)
+- Fixed difference placing
+- Fixed fires not going away when none meet the threshold
+- Fixed themes not switching
 
 ## 7.3 - February 5, 2025
 Link: <https://lcedit.com/top50>
