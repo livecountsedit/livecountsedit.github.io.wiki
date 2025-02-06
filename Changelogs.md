@@ -7,7 +7,7 @@ Want to help contribute? Make a pull request at the [Livecountsedit Github repos
 ## 7.3.1 - February 6, 2025
 Link: <https://lcedit.com/top50>
 
-Commit: <>
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/3711747d82ca4a84cd60d1996e571462513e9f16>
 
 ### Changes
 - Added a threshold option to the differences so they don't always appear
