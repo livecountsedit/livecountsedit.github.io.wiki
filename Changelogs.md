@@ -25,7 +25,7 @@ Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/0fba
 - Fixed API presets not working.
 - Made the odometer animation much more smooth.
 - Fixed the width/height of cards breaking with a theme change.
-- Centered rank text horizontally.
+- Fixed rank text not be centered horizontally.
 - Fixed theme changes not working.
 
 ## 7.3.2 - February 19, 2025
