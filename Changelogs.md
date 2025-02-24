@@ -5,6 +5,29 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.3.3 - February 19, 2025
+Link: <https://lcedit.com/top50>
+
+Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/0fba2c166800347af95026bfdc8649f7a935d8c9> <https://github.com/livecountsedit/livecountsedit.github.io/commit/6fff9ed05f595d831a7ae3e2228f4e514cd88d07> <https://github.com/livecountsedit/livecountsedit.github.io/commit/53807f74aa3ccc0da254536baa076f499998a406>
+
+### Changes
+- Added a way to use a gradient as the background color.
+- Moved the location of rank width.
+- Added header settings (user, battle, text).
+- Added a max text width feature.
+- Added consistent(ish) gain rates to the fysc streamer.
+- Changed how settings are displayed (better organized).
+- Slightly changed the UI.
+- Removed the hide setting keycode button.
+
+### Fixes
+- Fixed inputs having messed up steps.
+- Fixed API presets not working.
+- Made the odometer animation much more smooth.
+- Fixed the width/height of cards breaking with a theme change.
+- Centered rank text horizontally.
+- Fixed theme changes not working.
+
 ## 7.3.2 - February 19, 2025
 Link: <https://lcedit.com/top50>
 
