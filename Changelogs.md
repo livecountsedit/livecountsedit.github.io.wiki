@@ -5,6 +5,26 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.3.4 - February 24, 2025
+Link: <https://lcedit.com/top50>
+
+Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c91c3ea4aa3896a20d0adcc2d9e45c977e67654f> <https://github.com/livecountsedit/livecountsedit.github.io/commit/a4eb5f16b784be968a1691c10d2035d6435a60cd> <https://github.com/livecountsedit/livecountsedit.github.io/commit/0100b79d9759ad920446214f4157020a5438252f> <https://github.com/livecountsedit/livecountsedit.github.io/commit/d48524807fb25f4e4aabd5a0a18d30448c0f0599> <https://github.com/livecountsedit/livecountsedit.github.io/commit/3c17737fbfa5c6212b1b02d2af40d9b6351394ca> <https://github.com/livecountsedit/livecountsedit.github.io/commit/3a35f79f0c73ed5ed92a9199cbc7edde321b5725> <https://github.com/livecountsedit/livecountsedit.github.io/commit/d860bbf6af8deacf9d371d1544aa450f2ee86ea8> <https://github.com/livecountsedit/livecountsedit.github.io/commit/57516968574fdd18775c3bc3fa796a83618f245e>
+
+### Changes
+- Changed some styles with header settings
+- Added a font style changer to battle/user text
+- Added an order changer for top settings
+- Added gaps as a display mode for text
+- Added a way to specify the channels in a text
+
+### Fixes
+- Fixed items having a default parent
+- Fixed the interval of text/battle/user updates
+- Fixed counters having decimals
+- Fixed gains not displaying properly
+- Fixed user avatars not loading
+- Fixed ranks not being vertically centered
+
 ## 7.3.3 - February 23, 2025
 Link: <https://lcedit.com/top50>
 
