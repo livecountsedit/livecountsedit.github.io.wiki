@@ -5,7 +5,7 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
-## 7.3.3 - February 19, 2025
+## 7.3.3 - February 23, 2025
 Link: <https://lcedit.com/top50>
 
 Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/0fba2c166800347af95026bfdc8649f7a935d8c9> <https://github.com/livecountsedit/livecountsedit.github.io/commit/6fff9ed05f595d831a7ae3e2228f4e514cd88d07> <https://github.com/livecountsedit/livecountsedit.github.io/commit/53807f74aa3ccc0da254536baa076f499998a406>
