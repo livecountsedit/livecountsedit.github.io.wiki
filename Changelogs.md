@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.3.5 - February 25, 2025
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/2c7af397694f28af03fed4c04ac5dd1bbc6b879b>
+
+### Fixes
+- Hopefully fixes an issue with offline gains
+
 ## 7.3.4 - February 24, 2025
 Link: <https://lcedit.com/top50>
 
