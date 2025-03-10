@@ -5,6 +5,18 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.3.6 - March 10, 2025
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/21a9c5092d771ed0e33ddc94fec3af0df5e6aec0>
+
+### Changes
+- Updated the MDM fires
+- Increased height of fire list
+
+### Fixes
+- Fixed decimals existing on channel header settings.
+
 ## 7.3.5 - February 25, 2025
 Link: <https://lcedit.com/top50>
 
