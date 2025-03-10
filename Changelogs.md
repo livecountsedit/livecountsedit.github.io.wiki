@@ -8,10 +8,10 @@ Want to help contribute? Make a pull request at the [Livecountsedit Github repos
 ## 7.3.6 - March 10, 2025
 Link: <https://lcedit.com/top50>
 
-Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/21a9c5092d771ed0e33ddc94fec3af0df5e6aec0>
+Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/21a9c5092d771ed0e33ddc94fec3af0df5e6aec0> <https://github.com/livecountsedit/livecountsedit.github.io/commit/95b33a0ceb80a9b122357475b984c9f3b2a78125>
 
 ### Changes
-- Updated the MDM fires
+- Removed button to import MDM fires
 - Increased height of fire list
 
 ### Fixes
