@@ -8,7 +8,8 @@ Want to help contribute? Make a pull request at the [Livecountsedit Github repos
 ## 7.3.7 - March 13, 2025
 Link: <https://lcedit.com/top50>
 
-Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/8dfde44d80774a497caeacb1929eb836e7c5bd60>
+Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/8dfde44d80774a497caeacb1929eb836e7c5bd60>
+<https://github.com/livecountsedit/livecountsedit.github.io/commit/023e4411c6689673f27c3637e60dbf4ec87639e4>
 
 ### Fixes
 - This hopefully fixes a bug with Top 50 automatically putting the default background color as the card color instead of leaving it blank. This becomes an issue whenever you want to change the default card color. Old save files still have the background color Top 50 automatically put, so to remove all card colors, paste these two lines of code in the browser console (Ctrl + Shift + J):
@@ -16,6 +17,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/8dfde
 for (i = 0; i < data.data.length; i++)
     data.data[i].bg = '';
 ```
+- Hovering over a rank with fire icons enabled causes its background to turn dark grey
 
 ## 7.3.6 - March 10, 2025
 Link: <https://lcedit.com/top50>
