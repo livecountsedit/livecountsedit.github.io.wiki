@@ -5,6 +5,13 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.3.8 - March 15, 2025
+Link: <https://lcedit.com/top50>
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/9c6882f24e140fe3b4b21f6480c8cb1bfb217cc9>
+
+### Fix
+- This (hopefully) fixes an incorrect array index in the code involving audit settings that was causing issues.
+
 ## 7.3.7 - March 13, 2025
 Link: <https://lcedit.com/top50>
 
