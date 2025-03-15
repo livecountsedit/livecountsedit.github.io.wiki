@@ -7,6 +7,7 @@ Want to help contribute? Make a pull request at the [Livecountsedit Github repos
 
 ## 7.3.8 - March 15, 2025
 Link: <https://lcedit.com/top50>
+
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/9c6882f24e140fe3b4b21f6480c8cb1bfb217cc9>
 
 ### Fix
