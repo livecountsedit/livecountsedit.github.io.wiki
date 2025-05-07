@@ -5,10 +5,26 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.3.10 - May 7, 2025
+Link: <https://lcedit.com/top50>
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/d7ed8df07752e7bce2468f16db760dcd9dcd1519>
+
+### Fixes
+- Fixed errors for battle and user header items
+
+## 7.3.9 - April 18, 2025
+Link: <https://lcedit.com/top50>
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/adcaba920d27fc34693ba5fbbec5313803a0615a>
+
+### Fixes
+- Fixed forced updating for API counts
+
 ## 7.4.1 (preview) - April 1, 2025
 Link: <http://lcedit.com/top50/7.4.1>
 
 Commit: [https://github.com/livecountsedit/livecountsedit.github.io/commit/5c80f03acf9aa612e1d26cf95811446b385b2dd5>](https://randomperson3465.github.io/roll)
+
+⚠️ **WARNING: This was an __April Fools joke__ and NOT an actual update.**
 
 ### Changes
 This is a preview of a revamped version of Top 50 that RandomPerson3465 has been working on.
