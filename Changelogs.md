@@ -39,8 +39,6 @@ Link: <https://lcedit.com/top50>
 
 Commit: 
 - <https://github.com/livecountsedit/livecountsedit.github.io/commit/9693508a61c271e0fcfd69e102f0018959024638>
-- https://github.com/livecountsedit/livecountsedit.github.io/commit/6ffb429fd63df8a999939cccc969dd4f8769f34f> (hotfix 
-- <https://github.com/livecountsedit/livecountsedit.github.io/commit/a839cc3c5a6f68c68e4c2ee6bb1e36e5fc5aa1a9> (hotfix 2)
 
 ### Changes
 - Added the ability to change the font, and any font from Google Fonts can be imported (Design Settings)
