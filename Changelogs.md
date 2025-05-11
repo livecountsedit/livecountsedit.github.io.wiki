@@ -20,6 +20,7 @@ Commits:
 - Added the "battle line" to make viewing the difference easier if it is positioned between two boxes (Difference Settings)
 - The position of the rank can now be customized for each fire icon (Fire Settings)
 - Fire icons can be updated every few update intervals instead of every update interval (Fire Settings)
+- Counters can now be aligned to the center or right of the box (Design Settings)
 - Gains are now based on displayed counts instead of internal counts
 - Gains can now be based on an average of a few gains (Technical Settings)
    - ⚠️ Just remember to **PAUSE** before changing otherwise you could lose gain data (e.g. if it was 10 but you want to change it to 15, so you delete the 0, it becomes 1 and updates immediately to remove all your gain data)
