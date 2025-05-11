@@ -5,6 +5,38 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.4 - May 10, 2025
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/9693508a61c271e0fcfd69e102f0018959024638>
+
+### Changes
+- Added the ability to change the font, and any font from Google Fonts can be imported (Design Settings)
+   - The font for the header and main body can be customized separately (Design Settings)
+- Added the ability to change the font weight (boldness) of counters (Design Settings)
+- Differences can now be abbreviated (e.g. 1.23K instead of 1,234) (Difference Settings)
+- Added the "battle line" to make viewing the difference easier if it is positioned between two boxes (Difference Settings)
+- The position of the rank can now be customized for each fire icon (Fire Settings)
+- Fire icons can be updated every few update intervals instead of every update interval (Fire Settings)
+- Gains are now based on displayed counts instead of internal counts
+- Gains can now be based on an average of a few gains (Technical Settings)
+   - ⚠️ Just remember to **PAUSE** before changing otherwise you could lose gain data (e.g. if it was 10 but you want to change it to 15, so you delete the 0, it becomes 1 and updates immediately to remove all your gain data)
+   - ⚠️ Gain data is **NOT** saved upon reloading or in save files.
+- Gain data can be cleared (Technical Settings)
+- Resized some input boxes
+
+Thanks to the members of [Livecountsedit Discord](http://lcedit.com/about/discord) for suggestions!
+
+### Fixes
+- Sizing and positioning bugs with differences
+   - ⚠️ **You may need to reposition the differences in old save files now.**
+- Leading zeros in ranks were not working correctly (e.g. they were showing even when disabled)
+- The default difference image was still the old link to the MDM lightning image, even though it no longer exists
+- Input boxes for user ID in header settings showing "undefined"
+- There was too little contrast between the buttons for enabled setting sections and hidden ones
+
+If you find any bugs, please report it in the [Livecountsedit Discord](http://lcedit.com/about/discord).
+
 ## 7.3.10 - May 7, 2025
 Link: <https://lcedit.com/top50>
 
