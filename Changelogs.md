@@ -8,7 +8,9 @@ Want to help contribute? Make a pull request at the [Livecountsedit Github repos
 ## 7.4 - May 10, 2025
 Link: <https://lcedit.com/top50>
 
-Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/9693508a61c271e0fcfd69e102f0018959024638>
+Commits: 
+- <https://github.com/livecountsedit/livecountsedit.github.io/commit/9693508a61c271e0fcfd69e102f0018959024638>
+- <https://github.com/livecountsedit/livecountsedit.github.io/commit/cb78e4f0ae4f971fa08c66dd37573227026d727c> (hotfix)
 
 ### Changes
 - Added the ability to change the font, and any font from Google Fonts can be imported (Design Settings)
