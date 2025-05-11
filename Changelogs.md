@@ -34,6 +34,7 @@ Thanks to the members of [Livecountsedit Discord](http://lcedit.com/about/discor
 - The default difference image was still the old link to the MDM lightning image, even though it no longer exists
 - Input boxes for user ID in header settings showing "undefined"
 - There was too little contrast between the buttons for enabled setting sections and hidden ones
+- Differences were showing for blank slots
 
 If you find any bugs, please report it in the [Livecountsedit Discord](http://lcedit.com/about/discord).
 
