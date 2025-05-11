@@ -5,12 +5,42 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.4.1 - May 11, 2025
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/6976a784504c9cf6e1551543480b02f8c0132b92>
+
+### Changes
+- Added custom horizontal margin for fire icons
+- Added font weight customization for header
+- Added the ability to change the color for header battles and users
+- Added the ability to align counters to the side for header battles (i.e. left counter aligns to the left, difference is centered, right counter is aligns to the right)
+- Header battles and users can now have round avatars independent of the main counters
+- Added the ability to disable odometer color transition effects on the header battle/user counters
+- Gain rate average of X option is now saved with a button, so no need to pause when changing this anymore
+
+### Fixes
+- Header settings were not working
+- Header battle causes errors when there are fewer than two channels
+- Determining the fastest channel was still based on the last internal gain
+- Line break missing between some options
+- Header battle difference was affected by odometer color transitions
+- The "Difference" text in header battles was affected by name width
+- Image and fire not be removed when a channel is deleted
+- Cards remaining selected after deleting
+- Default update interval for headers was 0 instead of 2 seconds
+- Header channels for users and battles were staying even after the channel was deleted
+- "undefined" showing up in fire margin options if left blank
+- Numbers with decimals were not working for fire icon thresholds
+- The gain/lose background was still based on the internal count and would show even if the displayed count didn't change
+
 ## 7.4 - May 10, 2025
 Link: <https://lcedit.com/top50>
 
-Commits: 
+Commit: 
 - <https://github.com/livecountsedit/livecountsedit.github.io/commit/9693508a61c271e0fcfd69e102f0018959024638>
-- <https://github.com/livecountsedit/livecountsedit.github.io/commit/cb78e4f0ae4f971fa08c66dd37573227026d727c> (hotfix)
+- https://github.com/livecountsedit/livecountsedit.github.io/commit/6ffb429fd63df8a999939cccc969dd4f8769f34f> (hotfix 
+- <https://github.com/livecountsedit/livecountsedit.github.io/commit/a839cc3c5a6f68c68e4c2ee6bb1e36e5fc5aa1a9> (hotfix 2)
 
 ### Changes
 - Added the ability to change the font, and any font from Google Fonts can be imported (Design Settings)
@@ -40,6 +70,9 @@ Thanks to the members of [Livecountsedit Discord](http://lcedit.com/about/discor
 - Differences were showing for blank slots
 - The API update interval option wasn't labeled
 - Differences were being affected by odometer color transitions
+- [Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/cb78e4f0ae4f971fa08c66dd37573227026d727c): Differences were still showing after being disabled
+- [Hotfix 2](https://github.com/livecountsedit/livecountsedit.github.io/commit/6ffb429fd63df8a999939cccc969dd4f8769f34f): Fire icon margin top not working
+- [Hotfix 3](https://github.com/livecountsedit/livecountsedit.github.io/commit/a839cc3c5a6f68c68e4c2ee6bb1e36e5fc5aa1a9): When fire icons take more than 1 update interval to update, the margin top for the later update intervals would be reverted
 
 If you find any bugs, please report it in the [Livecountsedit Discord](http://lcedit.com/about/discord).
 
