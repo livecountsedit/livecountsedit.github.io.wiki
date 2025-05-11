@@ -38,6 +38,7 @@ Thanks to the members of [Livecountsedit Discord](http://lcedit.com/about/discor
 - Input boxes for user ID in header settings showing "undefined"
 - There was too little contrast between the buttons for enabled setting sections and hidden ones
 - Differences were showing for blank slots
+- The API update interval option wasn't labeled
 
 If you find any bugs, please report it in the [Livecountsedit Discord](http://lcedit.com/about/discord).
 
