@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.4.2 - May 12, 2025
+Link: <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/e948d3799da74f35d7c0179b1551189215c02d55>
+
+### Fix
+- Counters being aligned incorrectly after the first update interval
+
 ## 7.4.1 - May 11, 2025
 Link: <https://lcedit.com/top50>
 
