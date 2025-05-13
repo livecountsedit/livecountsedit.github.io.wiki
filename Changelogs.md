@@ -12,6 +12,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/e948d
 
 ### Fix
 - Counters being aligned incorrectly after the first update interval
+- [Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/fada0bbf4ed3ef89ac30cf94c1be4905c5c09973): Fire icons were slightly off after the update
 
 ## 7.4.1 - May 11, 2025
 Link: <https://lcedit.com/top50>
