@@ -35,7 +35,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/6976a
 - Line break missing between some options
 - Header battle difference was affected by odometer color transitions
 - The "Difference" text in header battles was affected by name width
-- Image and fire not be removed when a channel is deleted
+- Image and fire not being removed when a channel is deleted
 - Cards remaining selected after deleting
 - Default update interval for headers was 0 instead of 2 seconds
 - Header channels for users and battles were staying even after the channel was deleted
