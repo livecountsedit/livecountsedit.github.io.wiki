@@ -5,6 +5,12 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.4.3 - June 4, 2025
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/70b785d35ec909a5cf2a05daaad5c8c259b59c88>
+
+### Fix
+- This is a technical update: The MIME file type of all save files is now `text/plain` instead of `text/json`. This hopefully helps get around [this Discord bug](https://www.reddit.com/r/discordapp/comments/11jgnol/discord_isnt_uploading_my_json_files_properly/) that people were experiencing on Android. This update applies to all versions of Livecountsedit that use save files.
+
 ## 7.4.2 - May 12, 2025
 Link: <https://lcedit.com/top50>
 
