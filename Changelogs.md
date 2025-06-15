@@ -15,6 +15,7 @@ Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/ec32
 - Added a way to import only the channels of a specific save.
 - Added "top" and "bottom" buttons to fire settings.
 - Fixed/added back animated card switches.
+- Added a way to resize the main card container.
 
 ## 7.4.3 - June 4, 2025
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/70b785d35ec909a5cf2a05daaad5c8c259b59c88>
