@@ -5,6 +5,17 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.4.4 - June 14, 2025
+Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/ec32735ab646f23950b2152a4548f72b72304890> &<https://github.com/livecountsedit/livecountsedit.github.io/commit/78eff3c2032db8906f342ca5e279c5e573649650> (caching bypass)
+
+### Fix
+- Fixed a bug which made it impossible to edit a channel who wasn't displayed.
+
+### Changes
+- Added a way to import only the channels of a specific save.
+- Added "top" and "bottom" buttons to fire settings.
+- Fixed/added back animated card switches.
+
 ## 7.4.3 - June 4, 2025
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/70b785d35ec909a5cf2a05daaad5c8c259b59c88>
 
