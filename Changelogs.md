@@ -4,6 +4,28 @@ If changes don't seem to have taken effect or the website seems broken, try the 
 To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://lcedit.com/about/discord.html). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
+## 7.5 - January 27, 2026
+Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/dafaff7fa21485c55741e95c27c06ff55ce757a2> & <https://github.com/livecountsedit/livecountsedit.github.io/commit/c81a353bc832acc6ad7aee8d5c06639b7b760fc1> (caching bypass)
+
+### Changes
+- Added background images to the top 50 counter.
+- Added an option to only show the gap if the second channel is faster than the first to the top 50 counter.
+- Added an option to enable line graphs on the top 50 counter.
+- Added a way to add a footer to the top 50 counter.
+- Added the ability to use custom CSS in the top 50 counter.
+- Added an easy way to import and load scripts into the top 50 counter.
+- Added a way to change the font weight for fire icons.
+- Added a way to see your growth in the top 50 using NightBot.
+- Added options to remove the thumbnail/likes.dislikes/comments from the default lcedit video counter.
+- Added a display preset for the top 15 counters in the top 50 counter.
+- Added a way to see only 1 channel in the top 50 counter.
+
+- Changed how the header setting's text works. Basically, it uses variables now instead of the old method.
+- Changed how some of the css works accross the top 50 counter's settings.
+- Began organizing the top 50 counter's javascript files so they aren't in one giant 4,000 line file.
+- Added API settings to every single remaining channel counter!
+- Removed the BETA version of animated card changes.
+
 
 ## 7.4.4 - June 14, 2025
 Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/ec32735ab646f23950b2152a4548f72b72304890> & <https://github.com/livecountsedit/livecountsedit.github.io/commit/78eff3c2032db8906f342ca5e279c5e573649650> (caching bypass)
