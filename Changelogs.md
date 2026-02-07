@@ -4,6 +4,18 @@ If changes don't seem to have taken effect or the website seems broken, try the 
 To suggest new updates, ask for help, or report bugs, join the [Livecountsedit Discord server](https://lcedit.com/about/discord.html). Note that in accordance with [Discord's Terms of Service](https://dis.gd/terms), you have to be over the age of 13 to join.
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
+
+## 7.5.2 - February 6, 2026
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/ba68ccb76dcc1b4407515172bef35a92432fe70e>
+### Fixes
+- API updates not working
+- Technical: A programming pet peeve in the code
+
+## 7.5.1 - January 28, 2026
+Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c7db5ed5f78680cf5930e75e7cff39dd946aa07d> and <https://github.com/livecountsedit/livecountsedit.github.io/commit/be497cc505f3d84697f4a84dd7c66417687788e8>
+### Fixes
+- A critical mistake + typo that broke everything
+
 ## 7.5 - January 27, 2026
 Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/dafaff7fa21485c55741e95c27c06ff55ce757a2> & <https://github.com/livecountsedit/livecountsedit.github.io/commit/c81a353bc832acc6ad7aee8d5c06639b7b760fc1> (caching bypass)
 
