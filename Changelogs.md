@@ -21,7 +21,6 @@ Commits: <https://github.com/livecountsedit/livecountsedit.github.io/commit/dafa
 
 ### Changes
 - Added background images to the top 50 counter.
-- Added an option to only show the gap if the second channel is faster than the first to the top 50 counter.
 - Added an option to enable line graphs on the top 50 counter.
 - Added a way to add a footer to the top 50 counter.
 - Added the ability to use custom CSS in the top 50 counter.
