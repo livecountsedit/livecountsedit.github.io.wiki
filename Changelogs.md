@@ -5,6 +5,13 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.5.3 - March 23, 2026
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/0c7016d09f93a627a54b7ed72afca7f4adc7e2b3>
+### Changes
+- Added debug messages in the console for saving
+### Fixes
+- Autosave not working
+
 ## 7.5.2 - February 6, 2026
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/ba68ccb76dcc1b4407515172bef35a92432fe70e>
 ### Fixes
