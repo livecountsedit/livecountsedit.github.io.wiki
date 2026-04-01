@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.5.4 - March 31, 2026
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/954a2648b04b264ff4adb219906037d91768eff3>
+
+⚠️ **WARNING: This was an __April Fools joke__.**
+### Changes
+- Adds a "Remove Feature" button that allows you to select an input box from the settings and have it disappear.
+
+
 ## 7.5.3 - March 23, 2026
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/0c7016d09f93a627a54b7ed72afca7f4adc7e2b3>
 ### Changes
