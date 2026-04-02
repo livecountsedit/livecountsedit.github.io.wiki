@@ -12,6 +12,9 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/954a2
 ### Changes
 - Adds a "Remove Feature" button that allows you to select an input box from the settings and have it disappear.
 
+### Fixes
+[Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/b44a37ef222a1b8304e54a8bc01129b1bffce44f): Revert April Fool's joke
+
 
 ## 7.5.3 - March 23, 2026
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/0c7016d09f93a627a54b7ed72afca7f4adc7e2b3>
