@@ -5,6 +5,28 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.6 - June 10, 2026
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/50e90f3ce945acaa8c929587c548a61c173b24f3>
+### Changes
+- New and improved menu (tabs instead of the old ugly mess of settings).
+- Added a search tab to help find settings.
+- Changed the casing on options to keep things consistent: Setting tabs use title case (capitalized like titles), while options use sentence case.
+- Scripts renamed to Add-ons.
+- Add/Edit User has been combined into one tab.
+- Design Settings split into Design Settings and Styling.
+- Custom CSS setting moved under Styling.
+- The buttons for changing the order, saving, and deleting fires now use icons instead of text to make it more compact.
+- The settings now use the solid background color even if a background image is set, this prevents the menu text from blending in.
+### Fixes
+- Extra commas appearing in the list of installed add-ons.
+- Charts not appearing when channels are first added.
+- Charts not showing in the correct card.
+- Issues with text input boxes bleeding out of the container they are in.
+- Fixed issue of not being able to remove the background image.
+- Changing fonts were laggy due to it trying to update with every single key you press.
+- Animated card duration showed milliseconds instead of seconds.
+- Links stayed a dark blue even when the background is dark
+
 ## 7.5.4 - March 31, 2026
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/954a2648b04b264ff4adb219906037d91768eff3>
 
