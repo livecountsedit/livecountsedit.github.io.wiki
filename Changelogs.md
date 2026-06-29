@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.6.2 - June 28, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/e1851ee2042118a864ef461786cd3cba761cc109>
+
+### Fixes
+- Fixes the difference image being stretched to a square. The difference size in the settings now refers to the height of the image and the width is set accordingly.
+
 ## 7.6.1 - June 21, 2026
 For: Top 50 <https://lcedit.com/top50>
 
