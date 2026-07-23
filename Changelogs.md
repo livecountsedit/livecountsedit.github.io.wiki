@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.6.3 - July 23, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/9bc93ee98a76983d24432ded562d0f85c7b9736a>
+
+### Fixes
+- The fastest channel in the header was displaying the slowest one instead due to the sort order being backwards.
+
 ## 7.6.2 - June 28, 2026
 For: Top 50 <https://lcedit.com/top50>
 
