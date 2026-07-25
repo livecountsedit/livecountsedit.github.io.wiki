@@ -5,6 +5,27 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.6.4 - July 25, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/3ed2c98dd96f2ec1ba6499d3146e939b69d9b6e7>
+
+### Fixes
+- HTML embedding exploit in header/footer text.
+- Importing a save file where the counters don't have IDs would break things.
+- Some settings were not showing up in search results.
+- The installed script list would not update on install.
+- Paused saves would immediately resume upon reloading.
+
+### Changes
+- Added $abbhourly and $abbcount variables in headers - These give the abbreviated the hourly gain and the current counter value respectively, just like in the header of MDM's livestream. e.g. 1,234 subscribers per hour -> 1.23K subscribers per hour.
+- Added Streamer Mode - This will hide FYSC commands and certain API settings to prevent them from being exposed accidentally on livestreams.
+- The custom command maker will now copy the generated command to your clipboard instead of displaying the result in the alert.
+- When inputting gain values, the hourly gain estimate and standard deviation are now shown in a line of text below.
+- To prevent the console from being spammed, console messages no longer show unless Debug Mode under Technical Settings is enabled.
+- Added a "Run Code Snippet" button under the Add-ons section. This allows for code execution without having to open the browser console, and it works on mobile too. ⚠️ **Only use this if you know what you're doing or when a Livecountsedit developer asks you to run something for troubleshooting purposes. If you paste in untrusted code, anything that happens is 100% on YOU!**
+- When no add-ons are installed, the add-ons list says "Installed: none" instead of leaving a blank list of "Installed: "
+
 ## 7.6.3 - July 23, 2026
 For: Top 50 <https://lcedit.com/top50>
 
