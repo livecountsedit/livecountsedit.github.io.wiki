@@ -5,6 +5,19 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.7.1 - July 29, 2026
+
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/50db1404d80bffad830d67a33b6e794eb17e520e>
+
+### Fixes
+- The "Add" button for differences was on the same line as the dropdown for the "Show difference when" option when adding a difference effect.
+
+### Changes
+- The text on the "Add Fire Icon" and "Add Difference Effect" button now changes to "Cancel Adding Fire Icon" and "Cancel Adding Difference Effect" when the new effect menu shows up to reduce confusion.
+
+
 ## 7.7 - July 29, 2026
 Happy 7th anniversary of Livecountsedit! Thanks to the Livecountsedit Discord community for all of your suggestions!
 
