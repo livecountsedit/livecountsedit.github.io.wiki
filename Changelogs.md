@@ -6,7 +6,7 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
 ## 7.7 - July 29, 2026
-Happy 7th anniversary of Livecountsedit!
+Happy 7th anniversary of Livecountsedit! Thanks to the Livecountsedit Discord community for all of your suggestions!
 
 For: Top 50 <https://lcedit.com/top50>
 
