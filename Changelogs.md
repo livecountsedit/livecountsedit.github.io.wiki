@@ -5,6 +5,69 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.7 - July 29, 2026
+Happy 7th anniversary of Livecountsedit!
+
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/7ebebbbf8db06b0d94ae1b7632b5cb63adc3f165>
+
+### Fixes
+- The labels on fire icon settings were always white regardless of the background color.
+- The message for when a fire icon has a duplicated name says “fire emoji” instead of “fire icon.”
+- Fire icons can be edited to have no name or threshold.
+- Switching from Top 1 to either Top 10 or Top 100 doesn’t reset the card sizes.
+- Rank styling options for each fire icon would flood search results.
+- The text on the button for toggling Streamer Mode wouldn’t update when pressed.
+- Header/footer sections named “undefined” or with empty names would be silently filtered out without an error. This update also fixes it so that “undefined” is a valid name for a section.
+- Header/footer section names had an HTML embedding exploit. Angle brackets, single and double quotes, backslashes, and ampersands are banned in section names for now to prevent issues. If your section name has invalid characters, it gets replaced with a randomly generated ID upon loading.
+- Header/footer sections with duplicate names could be created
+- Channels with duplicate IDs could be created.
+- Excessive margins on both the main container and in ranks. You may need to adjust the margins for your fire icons accordingly.
+- Odometer class names were perpetually gaining extra spaces.
+- Fire icons weren’t immediately showing/disappearing when toggling.
+- Changing the image size on header/footer users didn’t work.
+- Users and battles on headers wouldn’t update immediately when the header is saved, but instead took 1 update interval to get started.
+- Fire icons were always square unless using the MDM “replace rank” option.
+- The height of the name would increase whenever the name contained Chinese, Japanese, or Korean characters which had the effect of stretching the rank boxes/fire icons.
+- There is now a proper gap between the rank box/fire icon and the images.
+- Top 15 appeared before Top 10 in theme options.
+- Ads appearing in cards in Top 50 (fixed by removing ads).
+- Battle containers were 80% of the width that they were supposed to be
+- Updating the image of the user on the right in header/footer battles depended on the existence of the one on the left.
+- The border on fire icons remains even when no fire effect is applied to the channel.
+- Name width limit applied to header/footer users and battles as well.
+- Users were sorted based on exact internal count rather than the displayed count.
+- Creating, moving, or deleting header sections didn’t save header settings even though the header itself got updated.
+- When colors are adjusted based on background color, it would affect header and footer items as well.
+- Charts were using the exact internal count instead of the displayed count.
+
+### Changes
+- Added the ability to have multiple difference effects with different thresholds.
+- Differences now have a time threshold option.
+- Differences can now be center and right aligned.
+- Font weights can now be customized for each fire icon.
+- Streamer Mode automatically enables when Nightbot is connected.
+- The boxes blocking content when Streamer Mode is on now change color when hovered or clicked on.
+- The setting for offline gains is now under Technical Settings.
+- Advanced header option sections now say “click to toggle” to make it more obvious that there are hidden settings.
+- Some header options are now conditional: e.g. User ID input box won’t show up if the type is Fastest Growing.
+- Removed extra line breaks in header/footer settings.
+- Added the ability to show ranks, apply fire effects, restrict considered users to a range of certain ranks, and pick the nth fastest growing/closest battle for users and battles in headers/footers.
+- Removed ads in Top 50 (this change currently only applies to Top 50 for now).
+- Added a toggle for the channel editor to either show the exact internal count (with decimals) or show the displayed count.
+- Using odometer colors is now off by default for header users and battles. This is due to the default background color and odometer colors both being black by default.
+- Added an option to toggle the use of odometer gain and lose colors
+- The option for aligning counters to sides for header battles is now enabled by default.
+- Default height for header battles and users is now 60 instead of 20.
+- When round avatars are disabled for header battles and users, the background also gets unrounded.
+- Added fastest closing type for header/footer battles.
+- Added an option to set the maximum number of chart values to any number between 2 and 50.
+- Showing charts is now disabled on Top 50 by default. This helps prevent old saves from before charts were added from lagging when loaded.
+- Header battles now sort by count to determine the closest gap even when channels are not sorted by count.
+- Technical: fix up a lot of bad code
+- Technical: `settingsEnabled` value (from before the menu update) now gets deleted upon loading
+
 ## 7.6.4 - July 25, 2026
 For: Top 50 <https://lcedit.com/top50>
 
