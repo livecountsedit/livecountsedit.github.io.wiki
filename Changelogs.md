@@ -5,6 +5,28 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.7.2 - July 30, 2026
+For: Top 50 <https://lcedit.com/top50>  (with a minimal change to the [Livecountsedit](https://lcedit.com/livecountsedit/) and [Livecounts.net](https://lcedit.com/livecountsnet/) counters)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/eea75d00ef4f9c73c865c65a609d5ba695bea967>
+
+### Fixes
+**Top 50**
+- Card background color turns black when editing a channel while paused
+- Names are not right aligned in header/footer battles when alignment is on
+- Header/footer battles still say “Leave blank for closest battle” in user ID fields
+- Odometer colors were not working correctly in header/footer battles
+- Differences were using odometer colors
+- [Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/8fefc822996d907d8302901165caf99e8b49382b): Comma decimal points not applying to abbreviated differences
+
+**Livecountsedit & Livecounts.net**
+- Fixes a typo in the odometer animation types on the Livecountsedit and Livecounts.net counters.
+
+### Changes
+- The odometer animation can now be customized: options are default, YT Studio, counting, and minimal. There is also an option to reverse the direction of the odometer animation.
+- Added an option to customize the number format: options are comma separators (123,456); dot seperators (123.456); space separators (123 456); apostrophe separators (123'456); Indian number formatting (1,23,456); and no separator (123456). For some formats there is also a choice for whether to use a period or a comma as a decimal point (used for formatting abbreviated differences + in the estimated gain text in the add/edit channel menus).
+- Technical: UUIDs are now generated with a cryptographically secure RNG.
+
 ## 7.7.1 - July 29, 2026
 
 For: Top 50 <https://lcedit.com/top50>
