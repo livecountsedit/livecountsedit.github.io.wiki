@@ -5,6 +5,17 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.7.4 - July 31, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/a35c5ef97eedd6bb9ddc00cb756d75c74b06a89e>
+
+### Fixes
+- Counters would wrap when the digits overflowed, leading to stretched fire icons. Counters now clip into the side instead.
+- Odometers would shift slightly when animating.
+- The odometer position was slightly lower than it used to be.
+- The counter alignment option wasn't working.
+
 ## 7.7.3 - July 31, 2026
 For: Top 50 <https://lcedit.com/top50>
 
