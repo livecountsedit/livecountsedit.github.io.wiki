@@ -13,7 +13,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/eea75
 ### Fixes
 **Top 50**
 - Card background color turns black when editing a channel while paused
-- Names are not right aligned in header/footer battles when alignment is on
+- Names on the right are not right aligned in header/footer battles when alignment is on
 - Header/footer battles still say “Leave blank for closest battle” in user ID fields
 - Odometer colors were not working correctly in header/footer battles
 - Differences were using odometer colors
