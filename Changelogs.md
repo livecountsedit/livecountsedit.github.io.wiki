@@ -5,6 +5,15 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.7.3 - July 31, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/e528be713a03d6f3cd71a61511f40c3608178730>
+
+### Fixes
+- The counter font weight would get reset to regular after the odometer animation.
+- The font size didn't apply to the counter on header users.
+
 ## 7.7.2 - July 30, 2026
 For: Top 50 <https://lcedit.com/top50>  (with a minimal change to the [Livecountsedit](https://lcedit.com/livecountsedit/) and [Livecounts.net](https://lcedit.com/livecountsnet/) counters)
 
