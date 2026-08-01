@@ -5,6 +5,17 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.7.5 - July 31, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/21c3cdecdd0c7ece9c331928451d3e8267cc67c6>
+
+### Fixes
+- When the mean gain is set but the standard deviation is not, the actual counters use min/max gains but the calculations for gains and passing times use mean gains, leading to inaccurate estimates.
+- Mean/standard deviation gains were not working when either the mean or standard deviation is 0.
+- Editing channels with mean/standard deviation gains was not working correctly.
+- Fire icon borders and difference effects were not disappearing when channels are deleted.
+
 ## 7.7.4 - July 31, 2026
 For: Top 50 <https://lcedit.com/top50>
 
