@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.7.6 - August 1, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/4138662df975a6233a200cf2cb92cf2009747888>
+
+### Fix
+- Editing channels that are not on-screen didn't work.
+
 ## 7.7.5 - July 31, 2026
 For: Top 50 <https://lcedit.com/top50>
 
