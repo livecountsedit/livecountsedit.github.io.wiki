@@ -5,6 +5,62 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.8 - August 14, 2026
+For: Top 50 <https://lcedit.com/top50>, Akshatmittal <https://lcedit.com/akshatmittal>, SocialBlade <https://lcedit.com/socialblade>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/bd13b55b6b3bcc88b1778ee70a93af53d04be52d>
+
+This is a unification update that unifies the SocialBlade & Akshatmittal counters, along with partial unification with Top 50. Saves have been introduced to the SocialBlade & Akshatmittal counters and their saves are all compatible with each other.
+
+### Fixes - Top 50
+- Min/max gains were not working correctly
+- The placeholder for API update body was giving the wrong idea (formatted incorrectly)
+- When using a mixerno.space preset, the interval got reset to the default 10, the headers/body became a string instead of an object, and the list of channels to fetch got cleared.
+- On the initial save created when the page is loaded, changing settings would also change the default settings due to using shallow copy instead of deep copy.
+- Updating the animated card options causes an alert box saying ‘Saved!’ to show up.
+- Top 50 would take 1 update interval to start updating instead of starting immediately. This was very noticeable on saves that use a longer update interval.
+- Cards with custom backgrounds kept their background when replaced by a counter with no custom background.
+
+### Changes - Top 50
+- No more 5 MB limit! This is because this update switches to using IndexedDB for saves instead of the incredibly limited localStorage. You may be prompted to download a backup save file just in case. Additionally, to ensure persistent data storage, you may need to grant permission to the site to store data, you can trigger this by manually pressing the “Save (in browser)” button. Works on Socialblade & Akshatmittal too. Note: it is still recommended that you use URLs for files instead of just uploading them.
+
+### Fixes - Socialblade & Akshatmittal
+- API Status Indicator gets reset to white text instead of black text when API updates are disabled.
+
+### Changes - Socialblade & Akshatmittal
+- Added advanced options & saves.
+- Added the ability to pause, reset, refresh count, and enable Streamer Mode.
+- Added partial exports/imports to saves.
+- Added overestimation leeway for API updates. Only works if “Force Updates” is turned off (so you’re making your own estimations). The way this works is, for example, your estimated count reaches 101M but the API count is still at 100M. The estimation leeway gives the % to drop back down by. For 10%, it will drop to 100.9M. For 20%, it will drop to 100.8M, etc.
+- Added mixero.space API presets
+
+### Fixes - Socialblade theme
+- Settings menu was slightly shorter than window height
+- Stuff in the SocialBlade navigation bar wasn’t visible
+- Non-functional buttons were leading back to the main page
+- Uploading a non-square image stretches the avatar box
+- The box with the plus sign under the avatar was ever so slightly too wide
+- Avatar alt text would distort the counter layout if the avatar failed to load
+- Gains would not work if the update interval hasn’t been changed
+- Fixes the platform icon being elevated way up whenever the browser window is flatter.
+- The chart was still showing “Subscribers” even when the counter type wasn’t YouTube.
+- Decorative buttons were linking to the main page instead of doing nothing.
+
+### Changes - Socialblade theme
+- The ‘This page updates every second’ now changes according to the update interval
+- Added the ability to toggle the SocialBlade logo and footer.
+- Added the ability to use the “Enter YouTube Username” box to input a count outside the menu.
+- Added a button to clear the chart.
+- Added a link to the Discord server in the menu.
+- Got rid of thousands of lines of unnecessary CSS copied from the original SocialBlade site.
+
+### Changes - Akshatmittal theme
+- As a result of counter unification, the default username is now ‘User’ instead of ‘Akshat Mittal’
+- Added API updates for banner, view count, and video count.
+- Removed extra links to Akshatmittal’s social media and the original site - those buttons are now decorative.
+- Added the ability to use the search bar to input a count outside the menu.
+- Added toggles for social media buttons and the featured users section on the sidebar.
+
 ## 7.7.6 - August 1, 2026
 For: Top 50 <https://lcedit.com/top50>
 
