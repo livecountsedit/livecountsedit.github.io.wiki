@@ -13,7 +13,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/bd13b
 This is a unification update that unifies the SocialBlade & Akshatmittal counters, along with partial unification with Top 50. Saves have been introduced to the SocialBlade & Akshatmittal counters and their saves are all compatible with each other.
 
 ### Fixes - Top 50
-- Min/max gains were not working correctly
+- Min/max gains were not working correctly with decimal gains
 - The placeholder for API update body was giving the wrong idea (formatted incorrectly)
 - When using a mixerno.space preset, the interval got reset to the default 10, the headers/body became a string instead of an object, and the list of channels to fetch got cleared.
 - On the initial save created when the page is loaded, changing settings would also change the default settings due to using shallow copy instead of deep copy.
