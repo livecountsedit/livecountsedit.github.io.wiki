@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.8.1 - August 16, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/8989fed134844b0815bb23beb4be3323e838c417>
+
+### Fix
+- When selecting a mixerno.space preset for API updates, the API interval would be divided by 1,000.
+
 ## 7.8 - August 14, 2026
 For: Top 50 <https://lcedit.com/top50>, Akshatmittal <https://lcedit.com/akshatmittal>, SocialBlade <https://lcedit.com/socialblade>
 
