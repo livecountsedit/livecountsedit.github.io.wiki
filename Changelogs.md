@@ -5,6 +5,20 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.8.2 - August 16, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/834e16e212e45d7cec498e1a3f155f56c24a1fb8>
+
+### Fixes
+- Connecting to Nightbot not working (undefined API code)
+- Can't partially import from SocialBlade/Akshatmittal with no counter into Top 50
+
+### Changes
+- Added partial imports/exports to Top 50. Choose what data to import/export instead of needing to include everything.
+- Removed public and private saves on Top 50 because this is now handled by partial imports (warning shows up if trying to export data with UUID, API settings, etc)
+- Import/export buttons are now in the new "Import & Export Data" tab
+
 ## 7.8.1 - August 16, 2026
 For: Top 50 <https://lcedit.com/top50>
 
