@@ -13,6 +13,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/834e1
 ### Fixes
 - Connecting to Nightbot not working (undefined API code)
 - Can't partially import from SocialBlade/Akshatmittal with no counter into Top 50
+- [Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/0dca7d29281902befb22f89b8d8aa3e2253544e3) - Partially importing a save without channels would clear channels even if '2' is typed in the prompt
 
 ### Changes
 - Added partial imports/exports to Top 50. Choose what data to import/export instead of needing to include everything.
