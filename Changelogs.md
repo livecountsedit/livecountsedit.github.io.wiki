@@ -18,6 +18,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/834e1
 - Added partial imports/exports to Top 50. Choose what data to import/export instead of needing to include everything.
 - Removed public and private saves on Top 50 because this is now handled by partial imports (warning shows up if trying to export data with UUID, API settings, etc)
 - Import/export buttons are now in the new "Import & Export Data" tab
+- As a result of the counter unification process, the default save file name is now `export.json` instead of `data.json`
 
 ## 7.8.1 - August 16, 2026
 For: Top 50 <https://lcedit.com/top50>
