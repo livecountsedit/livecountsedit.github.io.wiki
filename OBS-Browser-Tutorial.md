@@ -23,7 +23,7 @@ If you don't see this, you didn't follow Step 2 correctly.
 
 **Step 4**: You are free to use Livecountsedit as normal, except that alerts are disabled and confirmation prompts will automatically put in "OK" for you instead of appearing. Have fun streaming! If anything doesn't work, please make sure you have OBS Browser Mode enabled first, since it automatically disables when you refresh.
 
-### Exporting data
+## Exporting data
 ⚠️ It is important that you are NOT streaming while you do this (unless you want to potentially expose sensitive details like your Nightbot code in your save). Also make sure OBS Browser Mode is enabled!
 
 **Please follow the instructions carefully or you may lose data!**
