@@ -5,6 +5,20 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.8.3 - August 17, 2026
+For: Top 50 <https://lcedit.com/top50>
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/ec31004505b2201591eff867e4578d96909d8757>
+
+### Fixes
+- The text "Check the boxes to enable API updates for the corresponding data." didn't have its color adjusted to the background color.
+- Animated card changes options would show "Saved!" like you saved in the browser.
+- (Technical) Version last opened in save files not updating
+
+### Changes
+- Added OBS browser mode on Top 50, allowing you to use Top 50 in OBS browser sources. For a tutorial, see [this article](https://github.com/livecountsedit/livecountsedit.github.io/wiki/OBS-Browser-Tutorial).
+- Imports for files now look for `.json` and `.txt` files by default.
+
 ## 7.8.2 - August 16, 2026
 For: Top 50 <https://lcedit.com/top50>
 
