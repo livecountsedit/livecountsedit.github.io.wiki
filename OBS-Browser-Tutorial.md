@@ -1,4 +1,4 @@
-# How to use Livecountsedit in OBS browser sources
+# How to use Livecountsedit in OBS Browser sources
 
 With the 7.8.3 update, it is now possible to use Livecountsedit Top 50 in OBS browser sources. However, due to the way that OBS browser sources work, it can be a little tricky to import and export data.
 
@@ -38,7 +38,7 @@ If you don't see this, you didn't follow Step 2 correctly.
 
 ![Image](https://i.postimg.cc/rwSMqKjY/image.png)
 
-**Step 4**: Paste to the text box, then scroll down and check "Burn after read". This ensures your data is deleted from Pastebin as soon as you view it so others don't get a hold of it.
+**Step 4**: Interact with the Browser source again. Paste to the text box, then scroll down and check "Burn after read". This ensures your data is deleted from Pastebin as soon as you view it so others don't get a hold of it.
 
 ![Image](https://i.postimg.cc/mZJw7wWs/Untitled.png)
 
