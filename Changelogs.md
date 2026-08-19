@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.8.5 - August 19, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/6ef0b709152a8a0b03830a266dbc234263cdd75e>
+
+### Fixes
+- The "Cancel Adding Fire Icon" and "Cancel Adding Difference Effect" buttons didn't change back to "Add Fire Icon" and "Add Difference Effect" after a fire icon or difference effect gets added.
+
 ## 7.8.4 - August 18, 2026
 For: [Top 50](https://lcedit.com/top50), [Akshatmittal](https://lcedit.com/akshatmittal), [SocialBlade](https://lcedit.com/socialblade)
 
