@@ -5,6 +5,17 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.8.4 - August 18, 2026
+For: [Top 50](https://lcedit.com/top50), [Akshatmittal](https://lcedit.com/akshatmittal), [SocialBlade](https://lcedit.com/socialblade)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c81f61dd931548ed9eeb7e9f4b35246ab153faba>
+
+### Changes (all three)
+- The partial import prompt has been changed to a confirmation, and the message has also been changed to try to make it less confusing (because people were confused about it)
+
+### Changes (SocialBlade & Akshatmittal)
+- Added OBS browser mode to SocialBlade & Akshatmittal counters. For a tutorial, see [this article](https://github.com/livecountsedit/livecountsedit.github.io/wiki/OBS-Browser-Tutorial).
+
 ## 7.8.3 - August 17, 2026
 For: Top 50 <https://lcedit.com/top50>
 
