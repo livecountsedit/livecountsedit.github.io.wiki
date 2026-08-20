@@ -13,6 +13,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/226fe
 ### Fixes
 - Add-on installation/uninstallation being broken
 - Script information was being cached and not updating immediately
+- [Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/c54e46daea791051cdcda280e1f1d382f6d1b5ed) - Fixes add-on installation still being broken & fixes saving data not working correctly when connecting to Nightbot
 
 ## 7.8.5 - August 19, 2026
 For: [Top 50](https://lcedit.com/top50)
