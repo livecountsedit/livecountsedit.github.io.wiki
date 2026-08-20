@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.8.6 - August 20, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/226fed843457876531741f81dd267ad0186533d3>
+
+### Fixes
+- Add-on installation/uninstallation being broken
+
 ## 7.8.5 - August 19, 2026
 For: [Top 50](https://lcedit.com/top50)
 
