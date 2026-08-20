@@ -12,6 +12,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/226fe
 
 ### Fixes
 - Add-on installation/uninstallation being broken
+- Script information was being cached and not updating immediately
 
 ## 7.8.5 - August 19, 2026
 For: [Top 50](https://lcedit.com/top50)
