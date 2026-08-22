@@ -11,6 +11,12 @@ Livecountsedit v7 save format
 |`5`|`v7.0.10-12`|
 |`6`|`v7.1.0-2`|
 |`7`|`v7.1.3+`|
+|`8`|`v7.8+`|
+|`9`|`v7.9+`|
+
+
+# Save data categorization (save version 8+)
+These save files are compatible with each other on different counters and on Top 50. See this file for how each option is categorized in partial imports & exports: <https://lcedit.com/partial%20export%20categories.txt>
 
 ## Table of save types
 |Save Type|Counter|
@@ -18,7 +24,7 @@ Livecountsedit v7 save format
 |`1`|Livecountsedit theme|
 |`2`|Livecounts.net theme|
 
-# Save data format
+# Save data format (saves version 1-7 for the Livecountsedit & Livecounts.net counters only)
 ## save.allowHTML
 boolean - Default `false` - Introduced in save version `1`
 
