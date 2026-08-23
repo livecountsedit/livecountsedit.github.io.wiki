@@ -5,6 +5,15 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.9.1 - August 23, 2026
+For: All 5 single counters + [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/0f23d27d616cc90c0334d2f2e8ab5b39fd3b1eab>
+
+### Changes
+- Counters are now limited to 21 digits to prevent the odometer from lagging/crashing. Why 21 digits? It's the biggest number that JavaScript doesn't automatically format in scientific notation (which could cause issues with the odometer animation), and it's a reasonable upper limit when it comes to preventing crashes.
+- Changed the abbreviation for quadrillion (10^15) to Qa, and added abbreviations for quintillion (10^18) (Qi) and sextillion (10^21) (Sx).
+
 ## 7.9 - August 23, 2026
 For: All 5 single counters + [Top 50](https://lcedit.com/top50)
 
