@@ -45,6 +45,9 @@ This update makes changes to the save formats of Livecounts.net, Livecountsedit,
 ### Fix (Top 50)
 - Exported channels couldn't be imported back in.
 
+### Fix (Akshatmittal & Socialblade)
+- The API interval was still using the old one even after importing a new save with a different interval.
+
 ### Fix (Akshatmittal)
 - The view counter was always using the same gain type as the main counter.
 
