@@ -5,6 +5,61 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.9 - August 23, 2026
+For: All 5 single counters + [Top 50](https://lcedit.com/top50)
+
+This update makes changes to the save formats of Livecounts.net, Livecountsedit, and YT Studio counters. They should be automatically converted (with an option to download a backup before converting). You can manually convert old files here: https://lcedit.com/converter/
+
+### Changes (all 5 single counters)
+- Adds features from the original v7 Livecountsedit including:
+  - Number for “gain per”: so you can input stuff like gain per every 2 seconds or 3 minutes
+  - Custom distribution (note: custom distribution is not supported on Top 50, so it will be normalized to an equivalent mean/standard deviation gain)
+  - Minimum & maximum counts
+  - Update probability
+  - Styling (colors, fonts, font weight, odometer animation settings)
+- Input boxes for small numbers are now of small width
+
+### Changes (Livecountsedit, Livecounts.net, and YT Studio)
+- Introduces Top 50-compatible saves and updates the menu
+
+### Changes (Livecountsedit & Livecounts.net)
+- Removed public and private saves in favor of partial exporting
+- Removed HTML embedding feature in private saves
+
+### Changes (Livecounts.net)
+- Added view counter
+- Added preset buttons for light and dark mode
+
+### Changes (YT Studio)
+- Adds advanced options
+- The down arrow button is now functional in toggling the chart
+- When the chart is hidden, the counter moves and grows in size just like in the actual YT Studio now
+- Added a tip to show how to reopen the settings menu
+- Added a toggleable box on the top right to input count without the menu being open
+- Added a link to the Discord server
+- Abbreviated count on the chart now supports abbreviations for quadrillions (before the limit was 999 trillion)
+
+### Change (Top 50)
+- Removed import from YT Studio button as YT Studio saves are now directly compatible with Top 50.
+
+### Fix (Top 50)
+- Exported channels couldn't be imported back in.
+
+### Fix (Akshatmittal)
+- The view counter was always using the same gain type as the main counter.
+
+### Fixes (Livecounts.net)
+- Goal counter was using odometer colors
+- Headers & body not being saved/loaded correctly for API updates
+
+### Fixes (Socialblade)
+- The exclamation point at the end of the sentence was part of the link to the Discord server
+- Chart says "Subscribers" even when the counter type isn't YouTube
+
+### Fixes (YT Studio)
+- Abbreviated numbers on the right of the chart would still use a dot as a decimal point even when the dot is used as the thousands separator
+- Chart still shows “Subscribers” even when the footer text wasn’t that
+
 ## 7.8.6 - August 20, 2026
 For: [Top 50](https://lcedit.com/top50)
 
