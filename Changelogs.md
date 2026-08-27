@@ -20,6 +20,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/7a04d
 
 ### Changes (Compare counters)
 - Adds a "Swap channels" button that allows you to switch the positions of the left and right channels. A fun easter egg is that this button calls a function named `unoReverse()`
+- API updates on compare counters can be selected from updating just either one of the channels or updating both channels.
 
 ### Changes (Livecountsedit View)
 - Adds full screen mode
@@ -47,10 +48,16 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/7a04d
 - Pressing "Refresh count" would abbreviate view and video counters when abbreviated mode is on
 - Seeing the avatar or banner to a blank value would result in an error rather than using the default
 
+### Fix (Akshatmittal & Livecounts.net)
+- Counter IDs could be duplicated by setting the ID in API settings to be the same as the view or video counter
+
 ### Fixes (Akshatmittal)
 - The view and video counters would sometimes show decimals and could bypass the 21 digit limit
 - View and video counters could gain even when they are supposed to use the API count instead.
 - The mostly decorative sidebar wasn't toggleable and would cover up a significant portion of the screen on mobile (the sidebar can now be toggled by pressing the "YouTube Realtime" logo or the hamburger icon which may only show up on mobile)
+
+### Fixes (Livecounts.net)
+- View counter would be abbreviated if the abbreviated mode was on.
 
 ### Fixes (Livecountsedit)
 - The show chart toggle didn't work
