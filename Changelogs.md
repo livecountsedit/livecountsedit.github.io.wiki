@@ -5,6 +5,53 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10 - August 27, 2026
+For: Everything (counter unification complete!)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/7a04d5217985c21da34e297b1da1c68e8ff17340>
+
+### Changes (View and compare counters)
+- Adds compatible save files + advanced options to the view and compare counters, finally!
+- Renamed option “Channel editor shows exact internal count” to just “Editor shows exact internal count”
+- Counters’ default save name now corresponds to the counter theme to avoid mixing them up
+
+### Changes (View counters)
+- Added a default thumbnail image, which is used instead of a stretched avatar
+
+### Changes (Top 50)
+- Top 50 is now limited to 90,000 API requests per hour (to prevent making a mini DoS attack and instant crashing), which is enough for a full top 50 with each counter being updated once every 2 seconds.
+    - If your update interval and number of counters results in a rate of over 90,000 per hour, then some updates will be skipped at random to keep it at 90,000 per hour.
+- API requests are now spread out evenly across the update interval so they don't all go off at once.
+- You can now disable using observed gains for fires to make it use the more accurate set gain instead.
+
+### Fixes (Top 50)
+- API requests could have an update interval under 1 second (1 second is supposed to be the minimum)
+- Charts were jittering every time a new point was added before reaching the maximum number of chart points.
+- The icons for moving fire icons and difference effects were broken if a different font was used.
+- [Hotfix 2](https://github.com/livecountsedit/livecountsedit.github.io/commit/95d25e7af7870c945c56bd65e9949b4e7e6d88e6): (Technical) Console being spammed with chart data (leftover from debugging the above bug)
+
+### Fixes (all single counters)
+- Odometer was adding extra dashes when animating with certain negative counts
+- Pressing "Refresh count" would abbreviate view and video counters when abbreviated mode is on
+- Seeing the avatar or banner to a blank value would result in an error rather than using the default
+
+### Fixes (Akshatmittal)
+- The view and video counters would sometimes show decimals and could bypass the 21 digit limit
+- View and video counters could gain even when they are supposed to use the API count instead.
+- The mostly decorative sidebar wasn't toggleable and would cover up a significant portion of the screen on mobile (the sidebar can now be toggled by pressing the "YouTube Realtime" logo or the hamburger icon which may only show up on mobile)
+
+### Fixes (Livecountsedit)
+- The show chart toggle didn't work
+- Button for uploading the banner was missing
+- Avatar was disproportionately sized on smaller screens (e.g. mobile)
+
+### Fixes (Livecountsedit View)
+- Thumbnail aspect ratio was incorrect.
+- [Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/c6bd6a273cfa84abcf57285867bd32ee6e0a1d65): Thumbnail was appearing too small
+
+### Fixes (Akshatmittal Compare)
+- Banners could be of different heights
+
 ## 7.9.1 - August 23, 2026
 For: All 5 single counters + [Top 50](https://lcedit.com/top50)
 
