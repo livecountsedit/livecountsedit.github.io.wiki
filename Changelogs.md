@@ -5,6 +5,15 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.1 - August 27, 2026
+For: [Top 50](https://lcedit.com/top50), [Akshatmittal](https://lcedit.com/akshatmittal), [Akshatmittal View](https://lcedit.com/akshatmittal/video)
+
+### Fix (Top 50)
+- Importing a save on Top 50 would automatically uncheck fire settings due to a typo
+
+### Fix (Akshatmittal & Akshatmittal View)
+- The menu would stay in the same place after the sidebar was collapsed, causing it to be off-center
+
 ## 7.10 - August 27, 2026
 For: Everything (counter unification complete!)
 
