@@ -11,12 +11,24 @@ For: Everything (counter unification complete!)
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/7a04d5217985c21da34e297b1da1c68e8ff17340>
 
 ### Changes (View and compare counters)
-- Adds compatible save files + advanced options to the view and compare counters, finally!
+- Adds compatible save files + advanced options (including API updates, save files, etc) to the view and compare counters, finally!
 - Renamed option “Channel editor shows exact internal count” to just “Editor shows exact internal count”
 - Counters’ default save name now corresponds to the counter theme to avoid mixing them up
 
 ### Changes (View counters)
 - Added a default thumbnail image, which is used instead of a stretched avatar
+
+### Changes (Compare counters)
+- Adds a "Swap channels" button that allows you to switch the positions of the left and right channels. A fun easter egg is that this button calls a function named `unoReverse()`
+
+### Changes (Livecountsedit View)
+- Adds full screen mode
+
+### Changes (Akshatmittal compare)
+- Adds toggleable boxes in the header that you can use to input counts without scrolling down)
+- Adds a toggle for the "Share on Twitter" buttons as well as the "Subscribe" and "Change" buttons
+- Adds a toggle to allow the "Subscribe" button to increase the count of the corresponding channel by 1
+- Adds a toggle for the trophy icon for the leading channel
 
 ### Changes (Top 50)
 - Top 50 is now limited to 90,000 API requests per hour (to prevent making a mini DoS attack and instant crashing), which is enough for a full top 50 with each counter being updated once every 2 seconds.
@@ -49,8 +61,17 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/7a04d
 - Thumbnail aspect ratio was incorrect.
 - [Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/c6bd6a273cfa84abcf57285867bd32ee6e0a1d65): Thumbnail was appearing too small
 
+### Fixes (Livecountsedit Compare)
+- The cards wouldn't get narrowed when the window was being narrowed
+
 ### Fixes (Akshatmittal Compare)
 - Banners could be of different heights
+
+### The Big Red Button
+Did you import something that instantly crashes Livecountsedit every time you try to load? Experiencing issues due to errors and corrupted save data? The big red "RESET ALL DATA" button on the main page can help you here.
+- Fixed the issue of the button appearing tiny on mobile
+- The button is now OBS browser mode compatible
+- The button now tells you if you need to close other tabs due to them still using the database.
 
 ## 7.9.1 - August 23, 2026
 For: All 5 single counters + [Top 50](https://lcedit.com/top50)
