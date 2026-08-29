@@ -5,6 +5,15 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.3 - August 29, 2026
+For: All counters
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/6f2e4a491ec6064ba1ba259fdf86afb6f8dd200b>
+
+### Fix
+- Fixes an off by one error with offline gains (forgetting to subtract 1 to account for the fact that the page updates immediately upon loading)
+
+
 ## 7.10.2 - August 29, 2026
 For: [Livecountsedit theme](https://lcedit.com/livecountsedit)
 
