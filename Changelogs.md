@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.2 - August 29, 2026
+For: [Livecountsedit theme](https://lcedit.com/livecountsedit)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/a1b2ca94948eb6318306a581f537e35e3b0373ac>
+
+### Changes
+- Fixes the banner being hidden by default.
+
 ## 7.10.1 - August 27, 2026
 For: [Top 50](https://lcedit.com/top50), [Akshatmittal](https://lcedit.com/akshatmittal), [Akshatmittal View](https://lcedit.com/akshatmittal/video)
 
