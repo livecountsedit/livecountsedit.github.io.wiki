@@ -14,6 +14,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/05d89
 - Fixes the trophy icon on Akshatmittal compare:
     - The trophy icon would flicker if API updates are enabled.
     - The trophy icon was always on the left when in the actual Akshatmittal counter, it should be towards the inside (so the left counter should have the trophy icon on the right if it is leading).
+- [Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/fd6cefabf5f40d65e01f164fd29729d3cbe4b5b2): Fixes being unable to hide the trophy icon
 
 ## 7.10.3 - August 29, 2026
 For: All counters
