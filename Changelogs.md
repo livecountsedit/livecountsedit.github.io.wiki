@@ -12,6 +12,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/b2660
 
 ### Fixes
 - Bug with offline gains causing counters to get reset to 0 sometimes upon reloading.
+- [Hotfix 1](https://github.com/livecountsedit/livecountsedit.github.io/commit/a9a77f05e20dbe8f478dc76f4c81551e7972ad89) - New features are uncategorized in partial exports
 
 ### Changes
 - Offline gains now only apply if at least 5 intervals have passed
