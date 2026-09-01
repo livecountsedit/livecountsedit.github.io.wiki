@@ -5,6 +5,21 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.5 - September 1, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/b2660257f087e2fc11d32c61fdbb7d558ef332f6>
+
+### Fixes
+- Bug with offline gains causing counters to get reset to 0 sometimes upon reloading.
+
+### Changes
+- Offline gains now only apply if at least 5 intervals have passed
+- Huge thanks to [Quan13Dash](https://github.com/quan13dash), also known as M4thQuan58, for contributing the following features!
+    - An option to fade out long names like in MDM's top 100
+    - An option to change the alignment of the name (keep in mind you may need to increase name width so it goes all the way to the end of the card)
+- Adds a disclaimer for add-ons
+
 ## 7.10.4 - August 29, 2026
 For: [Akshatmittal Compare](https://lcedit.com/akshatmittal/compare)
 
