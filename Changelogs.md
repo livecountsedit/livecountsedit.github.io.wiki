@@ -19,6 +19,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/b2660
     - An option to fade out long names like in MDM's top 100
     - An option to change the alignment of the name (keep in mind you may need to increase name width so it goes all the way to the end of the card)
 - Adds a disclaimer for add-ons
+- Add-on images can now have varying widths and can now have up to a 3:1 aspect ratio instead of being forced to 2:1
 
 ## 7.10.4 - August 29, 2026
 For: [Akshatmittal Compare](https://lcedit.com/akshatmittal/compare)
