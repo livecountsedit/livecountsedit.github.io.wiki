@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.6 - September 2, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/98f01022364046af4a8865bc4a7a50496847a9b1>
+
+### Fix
+- Fixes a typo in the custom command maker, the part to change the gain rates should be `&rates=true` instead of `&rate=true`.
+
 ## 7.10.5 - September 1, 2026
 For: [Top 50](https://lcedit.com/top50)
 
