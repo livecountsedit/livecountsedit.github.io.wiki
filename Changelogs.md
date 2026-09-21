@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.7 - September 21, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/fc07314bdbd010aa7e11201ccce80401d2946472>
+
+### Change
+- Added a toggle for scrollbars
+
 ## 7.10.6 - September 2, 2026
 For: [Top 50](https://lcedit.com/top50)
 
