@@ -5,6 +5,15 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.8 - September 23, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/5761bedb7240efcc291ef13252b10dc3df873b10>
+
+### Fix
+- Fixes a bug where if a header/footer item was called "Item X" where X is the number of items already present, creating a new header item would automatically name it to the same as that item, allowing for duplicate section names.
+    - If you already have duplicated section names, you must manually rename them so there are no duplicates to avoid issues.
+
 ## 7.10.7 - September 21, 2026
 For: [Top 50](https://lcedit.com/top50)
 
