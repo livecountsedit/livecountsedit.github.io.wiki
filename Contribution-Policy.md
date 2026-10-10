@@ -3,6 +3,8 @@ We're glad you're interested in contributing to Livecountsedit! This article wil
 # How do I contribute?
 To contribute directly: The same way as you would to any Github repository: Make a fork of our Github repository, make changes in your fork, and submit a pull request on the original with your fork.
 
+⚠️ **HEADS UP!** In your Github settings, go to the Emails tab and **make sure "Keep my email addresses private" and "Block command line pushes that expose my email" are enabled. Otherwise, you could potentially expose your private email when committing.** If you want to be absolutely safe, don't contribute on an account that uses a personal or work email, instead create a new account with an email not tied to your personal accounts.
+
 If you would like to contribute an add-on (also known as script) to [Top 50](https://lcedit.com/top50): Post your code in the #scripts forum channel in our [Discord server](https://lcedit.com/about/discord). You can test it by pasting into the browser console (Ctrl+Shift+J) or by using the Run Code Snippet button in the Add-ons tab.
 
 # How do I decide whether to directly contribute or make an add-on?
