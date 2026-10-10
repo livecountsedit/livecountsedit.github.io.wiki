@@ -22,8 +22,6 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/7f4fc
 ### Changes (all)
 - Technical: Cache bypassing is now automated, so there shouldn't be any more issues due to us forgetting to update version numbers and your browser still caching the old version.
 
-### Changes
-
 ## 7.10.8 - September 23, 2026
 For: [Top 50](https://lcedit.com/top50)
 
