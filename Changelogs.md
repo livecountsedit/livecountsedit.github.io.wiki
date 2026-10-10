@@ -5,6 +5,25 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.9 - October 10, 2026
+For: All counters, but [Top 50](https://lcedit.com/top50) primarily
+
+Huge thanks to Black Domina for contributing this update!
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/7f4fcf9352ba1cc058e5865dc3bd1149ac46693d>
+
+### Changes (Top 50)
+- Adds the ability to export channels as CSV data for use with [AlienArt.io](https://alienart.io/) and [Flourish](https://app.flourish.studio/).
+- Adds the ability to do capture minutely channel count data for the aforementioned CSV exports.
+
+### Changes (all other counters)
+- Adds the ability to export the channel (or channels for compare mode) (image, name, and count) as a CSV.
+
+### Changes (all)
+- Technical: Cache bypassing is now automated, so there shouldn't be any more issues due to us forgetting to update version numbers and your browser still caching the old version.
+
+### Changes
+
 ## 7.10.8 - September 23, 2026
 For: [Top 50](https://lcedit.com/top50)
 
