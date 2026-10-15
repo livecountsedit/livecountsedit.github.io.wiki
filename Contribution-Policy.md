@@ -3,12 +3,20 @@ We're glad you're interested in contributing to Livecountsedit! This article wil
 # How do I contribute?
 To contribute directly: The same way as you would to any Github repository: Make a fork of our Github repository, make changes in your fork, and submit a pull request on the original with your fork.
 
-⚠️ **HEADS UP!** In your Github settings, go to the Emails tab and **make sure "Keep my email addresses private" and "Block command line pushes that expose my email" are enabled. Otherwise, you could potentially expose your private email when committing.** If you want to be absolutely safe, don't contribute on an account that uses a personal or work email, instead create a new account with an email not tied to your personal accounts.
+⚠️ **HEADS UP!** In your Github settings, go to the Emails tab and **make sure "Keep my email addresses private" and "Block command line pushes that expose my email" are enabled. Otherwise, you could potentially expose your private email when committing.** If you want to be absolutely safe, don't contribute on an account that uses a personal or work email, instead create a new account with an email not tied to your personal accounts. **Additionally, make sure your name in Git is configured correctly and not set to your real name or any other sensitive information.**
 
-If you would like to contribute an add-on (also known as script) to [Top 50](https://lcedit.com/top50): Post your code in the #scripts forum channel in our [Discord server](https://lcedit.com/about/discord). You can test it by pasting into the browser console (Ctrl+Shift+J) or by using the Run Code Snippet button in the Add-ons tab.
+If you would like to contribute an add-on (also known as script) to [Top 50](https://lcedit.com/top50): Post your code in the #scripts forum channel in our [Discord server](https://lcedit.com/about/discord). You can test it by pasting into the browser console (Ctrl+Shift+J) or by using the Run Code Snippet button in the Add-ons tab. You can also install a browser extension like Tampermonkey that allows for user-scripts that persist after refreshing.
 
 # How do I decide whether to directly contribute or make an add-on?
-That is a great question. Direct contribution generally works best for bug fixes and small features that fit well with Livecountsedit, please coordinate with us on Discord if you ever plan on directly contributing anything big, to prevent any conflicts. Add-ons, on the other hand, can be almost anything you want and requires no coordination with us beyond submitting the code and an image/description. Note that add-ons are considered unofficial and are reviewed less rigourously, so we will NOT guarantee that they will work in all future versions or don't have any logic errors. Add-ons also need to be manually installed by pressing the "Install" button or loading a save file with it installed. If an add-on is ever found to crash the site, we will remove it until the original creator fixes it.
+Direct contribution generally works best for bug fixes and small features that fit well with Livecountsedit. For larger contributions, please coordinate with us (AJ and RandomPerson3465) on Discord in order to prevent conflicts. Direct contributions will be considered official Livecountsedit code, are reviewed more rigourously, and becomes our responsibility to maintain.
+
+Add-ons, on the other hand, can be almost anything you want and requires no coordination with us beyond submitting the code and an image/description. 
+
+⚠️  **Note that add-ons are considered unofficial and are reviewed less rigourously, so we will NOT guarantee that they will work in all future versions or don't have any logic errors.** Additionally, we cannot guarantee that any set of add-ons will be compatible when installed together.**  
+
+Add-ons also need to be manually installed by users, by pressing the "Install" button or loading a save file with it installed. If an add-on is ever found to crash the site, we will remove it until the original creator fixes it.
+
+🚨 **If you find any add-on or combination of add-ons that crash the site, please report it in #lcedit-bugs in our [Discord server](https://lcedit.com/about/discord) immediately!**
 
 ## A rule of thumb is as follows:
 
@@ -26,7 +34,12 @@ Bigger features, utility mods, etc.
 Random fun stuff, MDM-style things, etc.
 - almost always works better as a script/add-on
 
-Contributing directly will grant you the Contributor role in our Discord server, while contributing an add-on will grant you the Script Developer role. Both are greatly appreciated and please note that they are just roles, neither gives any special perks in the server.
+Contributing directly will grant you the Contributor role in our Discord server, while contributing an add-on will grant you the Script Developer role. Both are greatly appreciated and please note that they are just roles, neither gives any special perks in the server beyond a 10% XP boost.
+
+# AI Policy
+**AI usage is 100% allowed for direct contributions.** However, we do review code submitted by direct contribution more rigourously and we may ask you to make changes - if you used AI to generate the whole thing, and demonstrate that you don't understand what it gave you, it is highly likely that we will reject your contribution.
+
+For add-on contributions, AI usage is also 100% allowed for __assisting__ your creation. However, due to our community showing an increasing dislike for AI submissions, submitting add-ons that are suspected to be entirely or mostly generated by AI will NOT grant you the Script Developer role in our Discord server, and your add-on's creation and updates will also NOT be announced in our Discord server. Note that we do plan on labeling these AI-generated add-ons on our site and also adding an option to filter them out.
 
 # Do's and don'ts of contributing
 
