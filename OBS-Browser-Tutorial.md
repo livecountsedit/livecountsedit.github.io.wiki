@@ -36,7 +36,13 @@ If you don't see this, you didn't follow Step 2 correctly.
 
 **Step 3**: Exit the Interact menu. Go to your Browser source Properties, and change the URL to `https://pastebin.com`, and press OK.
 
-![Image](https://i.postimg.cc/rwSMqKjY/image.png)
+### Pastebin disclaimer
+
+⚠️ **NOTICE: Pastebin will not allow you to post pastes greater than 512 KB in size.** Feel free to use any alternative Pastebin-like site, for example, [PrivateBin](https://privatebin.net/) at (`https://privatebin.net/`), which has a 10 MB limit, but be aware that the resulting URL will be significantly longer, so you may want to do something like open the QR code and scan it on your phone once you're done.
+
+
+![Image](https://i.postimg.cc/rwSMqKjY/image.png) 
+
 
 **Step 4**: Interact with the Browser source again. Paste to the text box, then scroll down and check "Burn after read". This ensures your data is deleted from Pastebin as soon as you view it so others don't get a hold of it.
 
