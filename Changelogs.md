@@ -20,6 +20,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c7f5a
 - Adds a way to quickly uninstall all add-ons or all AI-generated add-ons.
 - Adds "X" buttons in the installed add-ons list to all for quick uninstallation of an add-on.
 - Technical: In the scripts Github repo, adds a workflow and a command line tool to help with writing add-on metadata.
+- Technical: Metadata for scripts is now in .json format, and scripts use regular .js instead of the custom .lcscript extension, so Github would recognize it
 
 ### Fixes
 - Hotfix 1-4: Fixes stupid errors because I'm an idiot that can't be bothered to test before pushing
