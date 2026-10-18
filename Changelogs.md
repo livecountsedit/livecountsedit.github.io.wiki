@@ -19,6 +19,8 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c7f5a
 - Adds a way to filter AI generated add-ons out, and AI add-ons are hidden by default.
 - Adds a way to quickly uninstall all add-ons or all AI-generated add-ons.
 - Adds "X" buttons in the installed add-ons list to all for quick uninstallation of an add-on.
+- Added an add-on published date (different from created, because we may not add them on the same day)
+- Dates are now formatted as YYYY-MM-DD instead of M/D/YYYY
 - Technical: In the scripts Github repo, adds a workflow and a command line tool to help with writing add-on metadata.
 - Technical: Metadata for scripts is now in .json format, and scripts use regular .js instead of the custom .lcscript extension, so Github would recognize it
 
