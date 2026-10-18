@@ -5,6 +5,25 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.10 - October 18, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/c7f5a28654687c55f30e3208e286775a79ca3c58>
+
+### Changes
+- Adds a way to sort add-ons by name, or by creation, publish date, and last upload date.
+- Adds pagination for add-ons (shows 6 per page)
+- Adds tags to add-ons, which can be filtered.
+- Adds a way to filter add-ons by author.
+- Adds AI labels to add-ons which were created using generative AI.
+- Adds a way to filter AI generated add-ons out, and AI add-ons are hidden by default.
+- Adds a way to quickly uninstall all add-ons or all AI-generated add-ons.
+- Adds "X" buttons in the installed add-ons list to all for quick uninstallation of an add-on.
+- Technical: In the scripts Github repo, adds a workflow and a command line tool to help with writing add-on metadata.
+
+### Fixes
+- Hotfix 1-4: Fixes stupid errors because I'm an idiot that can't be bothered to test before pushing
+
 ## 7.10.9 - October 10, 2026
 For: All counters, but [Top 50](https://lcedit.com/top50) primarily
 
