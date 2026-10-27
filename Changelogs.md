@@ -22,7 +22,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/cadc6
 - The "Move up" and "Move down" buttons weren't working correctly immediately after a section rename.
 - In the "Edit Channel" menu, the channel ID wasn't disappearing even after switching it back to "Select".
 - The standard deviation for estimated gains wasn't calculated correctly due to a bracketing error in the code.
-
+- [Hotfix 1](<https://github.com/livecountsedit/livecountsedit.github.io/commit/cfaf40b01a0adc3d5d3e840d29cac5cb6b50d2f6>): Noticed that fixing the small text for header options to be grey as it was intended makes it look bad on some background colors
 
 ## 7.10.10 - October 18, 2026
 For: [Top 50](https://lcedit.com/top50)
