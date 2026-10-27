@@ -5,6 +5,25 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.11 - October 26, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/cadc6e0cd86a029c6327d863581e7b5673e8eaff>
+
+### Changes
+- Adds all font weights to header items.
+- Header items may now include angle brackets, single and double quotes, backslashes, and ampersands in their names again and now work without any issues.
+
+### Fixes
+- All HTML injection issues (hopefully) (spent so much time rewriting header code to ensure that it's safe, fixed an HTML injection exploit with the channel ID)
+- The select menu for editing channels wouldn't work correctly if a channel had ID "select".
+- When editing fire icons, the rank font weight select menu wasn't wide enough.
+- The "Select using Edit Channel to find" placeholder wasn't there for the User ID fields for header battles.
+- The "Move up" and "Move down" buttons weren't working correctly immediately after a section rename.
+- In the "Edit Channel" menu, the channel ID wasn't disappearing even after switching it back to "Select".
+- The standard deviation for estimated gains wasn't calculated correctly due to a bracketing error in the code.
+
+
 ## 7.10.10 - October 18, 2026
 For: [Top 50](https://lcedit.com/top50)
 
