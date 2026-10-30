@@ -5,6 +5,15 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+# 7.10.12 - October 29, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/38a57603f85f7d93209fda39a9794aef868e7273>
+
+### Changes
+- Fixes the show rank option not working for header user items.
+- Fixes header text being duplicated
+
 ## 7.10.11 - October 26, 2026
 For: [Top 50](https://lcedit.com/top50)
 
@@ -23,6 +32,7 @@ Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/cadc6
 - In the "Edit Channel" menu, the channel ID wasn't disappearing even after switching it back to "Select".
 - The standard deviation for estimated gains wasn't calculated correctly due to a bracketing error in the code.
 - [Hotfix 1](<https://github.com/livecountsedit/livecountsedit.github.io/commit/cfaf40b01a0adc3d5d3e840d29cac5cb6b50d2f6>): Noticed that fixing the small text for header options to be grey as it was intended makes it look bad on some background colors
+- [Hotfix 2](<https://github.com/livecountsedit/livecountsedit.github.io/commit/4929de882837db1c1257cd03a6932ab12575fd0a>): Fix header text appearing on multiple lines instead of being on one line
 
 ## 7.10.10 - October 18, 2026
 For: [Top 50](https://lcedit.com/top50)
