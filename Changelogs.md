@@ -5,7 +5,7 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
-# 7.10.12 - October 29, 2026
+## 7.10.12 - October 29, 2026
 For: [Top 50](https://lcedit.com/top50)
 
 Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/38a57603f85f7d93209fda39a9794aef868e7273>
