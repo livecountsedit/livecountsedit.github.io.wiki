@@ -5,6 +5,21 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.13 - November 15, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/596b2365c4387376833128b69c0b07768857a94b>
+
+### Changes
+- Random and waterfall count updates are now a single dropdown option instead of being checkboxes (if you had both at the same time, it would just be waterfall updates as logically they are mutually exclusive options)
+- Added options to show ranks and counts in the quick select menu.
+
+### Fixes
+- Partial imports would retain the `lastOnline` timestamp of the partially imported save, which would screw with offline gains. Unchecking "Current state and preferences" would now exclude the `lastOnline` timestamp from the save file.
+- Counters would show 0 initially, even when the saved count isn't 0. This was evident if the save file was paused when loaded.
+- The quick select menu wouldn't show any channels if the save file was paused when loaded.
+- Counters would freeze for one of the new update intervals instead of updating immediately when the update interval is changed.
+
 ## 7.10.12 - October 29, 2026
 For: [Top 50](https://lcedit.com/top50)
 
