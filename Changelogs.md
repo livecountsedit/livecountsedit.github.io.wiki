@@ -5,6 +5,14 @@ To suggest new updates, ask for help, or report bugs, join the [Livecountsedit D
 
 Want to help contribute? Make a pull request at the [Livecountsedit Github repository.](https://github.com/livecountsedit/livecountsedit.github.io)
 
+## 7.10.14 - November 17, 2026
+For: [Top 50](https://lcedit.com/top50)
+
+Commit: <https://github.com/livecountsedit/livecountsedit.github.io/commit/3630d26a6913c2aba3c81e805bc931aa743b8bed>
+
+### Changes (or fix)
+- Adds the ability to customize footer section widths independently of the header section widths.
+
 ## 7.10.13 - November 15, 2026
 For: [Top 50](https://lcedit.com/top50)
 
